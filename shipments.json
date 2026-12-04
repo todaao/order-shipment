@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-13",
   "skus": [
     {
       "sku_code": "4580805240444",
@@ -78,10 +78,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 232,
+          "tob": 210,
           "overseas": 0,
-          "other": 61,
-          "total": 293
+          "other": 60,
+          "total": 270
         }
       }
     },
@@ -224,11 +224,11 @@
           "total": 63
         },
         "2026-11": {
-          "ec": 2,
-          "tob": 80,
+          "ec": 1,
+          "tob": 0,
           "overseas": 0,
-          "other": 3,
-          "total": 85
+          "other": 0,
+          "total": 1
         }
       }
     },
@@ -302,10 +302,10 @@
         },
         "2026-11": {
           "ec": 1,
-          "tob": 80,
+          "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 82
+          "other": 0,
+          "total": 1
         }
       }
     },
@@ -532,11 +532,11 @@
           "total": 4119
         },
         "2026-11": {
-          "ec": 98,
-          "tob": 2402,
+          "ec": 46,
+          "tob": 1944,
           "overseas": 0,
-          "other": 214,
-          "total": 2714
+          "other": 31,
+          "total": 2021
         }
       }
     },
@@ -616,11 +616,11 @@
           "total": 9
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 3,
           "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 6
+          "other": 0,
+          "total": 3
         }
       }
     },
@@ -700,11 +700,11 @@
           "total": 206
         },
         "2026-11": {
-          "ec": 7,
-          "tob": 262,
+          "ec": 5,
+          "tob": 261,
           "overseas": 0,
-          "other": 21,
-          "total": 290
+          "other": 10,
+          "total": 276
         }
       }
     },
@@ -785,10 +785,10 @@
         },
         "2026-11": {
           "ec": 1,
-          "tob": 253,
+          "tob": 252,
           "overseas": 0,
-          "other": 20,
-          "total": 274
+          "other": 10,
+          "total": 263
         }
       }
     },
@@ -868,11 +868,11 @@
           "total": 1922
         },
         "2026-11": {
-          "ec": 28,
-          "tob": 354,
+          "ec": 6,
+          "tob": 216,
           "overseas": 0,
-          "other": 34,
-          "total": 416
+          "other": 0,
+          "total": 222
         }
       }
     },
@@ -922,13 +922,6 @@
           "overseas": 0,
           "other": 0,
           "total": 2
-        },
-        "2026-11": {
-          "ec": 1,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -1008,11 +1001,11 @@
           "total": 704
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 2051,
+          "ec": 2,
+          "tob": 2048,
           "overseas": 0,
-          "other": 40,
-          "total": 2094
+          "other": 30,
+          "total": 2080
         }
       }
     },
@@ -1158,8 +1151,8 @@
           "ec": 0,
           "tob": 17,
           "overseas": 0,
-          "other": 1,
-          "total": 18
+          "other": 0,
+          "total": 17
         }
       }
     },
@@ -1225,11 +1218,11 @@
           "total": 6
         },
         "2026-11": {
-          "ec": 2,
+          "ec": 1,
           "tob": 6,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 7
         }
       }
     },
@@ -1295,11 +1288,11 @@
           "total": 6
         },
         "2026-11": {
-          "ec": 1,
+          "ec": 0,
           "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 10
         }
       }
     },
@@ -1358,11 +1351,11 @@
           "total": 5
         },
         "2026-11": {
-          "ec": 1,
+          "ec": 0,
           "tob": 13,
           "overseas": 0,
-          "other": 1,
-          "total": 15
+          "other": 0,
+          "total": 13
         }
       }
     },
@@ -1981,11 +1974,11 @@
           "total": 4226
         },
         "2026-11": {
-          "ec": 80,
-          "tob": 1560,
+          "ec": 6,
+          "tob": 594,
           "overseas": 0,
-          "other": 22,
-          "total": 1662
+          "other": 0,
+          "total": 600
         }
       }
     },
@@ -2399,13 +2392,6 @@
           "overseas": 0,
           "other": 0,
           "total": 6
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 0,
-          "overseas": 0,
-          "other": 1,
-          "total": 1
         }
       }
     },
@@ -2611,11 +2597,11 @@
           "total": 88
         },
         "2026-11": {
-          "ec": 9,
-          "tob": 596,
+          "ec": 6,
+          "tob": 586,
           "overseas": 0,
-          "other": 2,
-          "total": 607
+          "other": 0,
+          "total": 592
         }
       }
     },
@@ -2695,11 +2681,11 @@
           "total": 66
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 590,
+          "ec": 0,
+          "tob": 576,
           "overseas": 0,
-          "other": 1,
-          "total": 594
+          "other": 0,
+          "total": 576
         }
       }
     },
@@ -2772,11 +2758,11 @@
           "total": 70
         },
         "2026-11": {
-          "ec": 2,
-          "tob": 586,
+          "ec": 0,
+          "tob": 576,
           "overseas": 0,
-          "other": 1,
-          "total": 589
+          "other": 0,
+          "total": 576
         }
       }
     },
@@ -2849,11 +2835,11 @@
           "total": 67
         },
         "2026-11": {
-          "ec": 2,
-          "tob": 586,
+          "ec": 0,
+          "tob": 576,
           "overseas": 0,
-          "other": 1,
-          "total": 589
+          "other": 0,
+          "total": 576
         }
       }
     },
@@ -3010,11 +2996,11 @@
           "total": 1689
         },
         "2026-11": {
-          "ec": 86,
-          "tob": 1120,
+          "ec": 25,
+          "tob": 420,
           "overseas": 0,
-          "other": 30,
-          "total": 1236
+          "other": 0,
+          "total": 445
         }
       }
     },
@@ -3080,11 +3066,11 @@
           "total": 4
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 2
         }
       }
     },
@@ -3493,11 +3479,11 @@
           "total": 688
         },
         "2026-11": {
-          "ec": 115,
-          "tob": 700,
+          "ec": 73,
+          "tob": 390,
           "overseas": 0,
-          "other": 156,
-          "total": 971
+          "other": 25,
+          "total": 488
         }
       }
     },
@@ -3536,10 +3522,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 680,
+          "tob": 200,
           "overseas": 0,
           "other": 0,
-          "total": 680
+          "total": 200
         }
       }
     },
@@ -3606,10 +3592,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 640,
+          "tob": 624,
           "overseas": 0,
           "other": 0,
-          "total": 640
+          "total": 624
         }
       }
     },
@@ -3706,8 +3692,8 @@
           "ec": 0,
           "tob": 468,
           "overseas": 0,
-          "other": 4,
-          "total": 472
+          "other": 0,
+          "total": 468
         }
       }
     },
@@ -3879,10 +3865,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 86,
+          "tob": 30,
           "overseas": 0,
           "other": 0,
-          "total": 86
+          "total": 30
         }
       }
     },
@@ -3935,10 +3921,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 127,
+          "tob": 71,
           "overseas": 0,
-          "other": 20,
-          "total": 147
+          "other": 0,
+          "total": 71
         }
       }
     },
@@ -3983,11 +3969,11 @@
           "total": 292
         },
         "2026-11": {
-          "ec": 5,
-          "tob": 517,
+          "ec": 0,
+          "tob": 393,
           "overseas": 0,
-          "other": 11,
-          "total": 533
+          "other": 1,
+          "total": 394
         }
       }
     },
@@ -4585,11 +4571,11 @@
           "total": 2636
         },
         "2026-11": {
-          "ec": 349,
-          "tob": 3420,
+          "ec": 124,
+          "tob": 1429,
           "overseas": 0,
-          "other": 682,
-          "total": 4451
+          "other": 160,
+          "total": 1713
         }
       }
     },
@@ -4648,11 +4634,11 @@
           "total": 2687
         },
         "2026-11": {
-          "ec": 283,
-          "tob": 3495,
+          "ec": 126,
+          "tob": 1377,
           "overseas": 0,
-          "other": 730,
-          "total": 4508
+          "other": 195,
+          "total": 1698
         }
       }
     },
@@ -4711,11 +4697,11 @@
           "total": 3843
         },
         "2026-11": {
-          "ec": 699,
-          "tob": 3892,
+          "ec": 224,
+          "tob": 1479,
           "overseas": 0,
-          "other": 1111,
-          "total": 5702
+          "other": 245,
+          "total": 1948
         }
       }
     },
@@ -4774,11 +4760,11 @@
           "total": 1463
         },
         "2026-11": {
-          "ec": 108,
-          "tob": 2348,
+          "ec": 51,
+          "tob": 1051,
           "overseas": 0,
-          "other": 297,
-          "total": 2753
+          "other": 61,
+          "total": 1163
         }
       }
     },
@@ -4837,11 +4823,11 @@
           "total": 1448
         },
         "2026-11": {
-          "ec": 93,
-          "tob": 2614,
+          "ec": 32,
+          "tob": 1264,
           "overseas": 0,
-          "other": 311,
-          "total": 3018
+          "other": 63,
+          "total": 1359
         }
       }
     },
@@ -4893,11 +4879,11 @@
           "total": 71000
         },
         "2026-11": {
-          "ec": 10956,
-          "tob": 27040,
+          "ec": 4811,
+          "tob": 8021,
           "overseas": 0,
-          "other": 4314,
-          "total": 42310
+          "other": 978,
+          "total": 13810
         }
       }
     },
@@ -4942,11 +4928,11 @@
           "total": 286
         },
         "2026-11": {
-          "ec": 174,
+          "ec": 84,
           "tob": 0,
           "overseas": 0,
-          "other": 45,
-          "total": 219
+          "other": 0,
+          "total": 84
         }
       }
     },
@@ -4998,11 +4984,11 @@
           "total": 9993
         },
         "2026-11": {
-          "ec": 435,
-          "tob": 22934,
+          "ec": 3,
+          "tob": 10823,
           "overseas": 0,
-          "other": 2459,
-          "total": 25828
+          "other": 457,
+          "total": 11283
         }
       }
     },
@@ -5045,13 +5031,6 @@
           "overseas": 0,
           "other": 0,
           "total": 4
-        },
-        "2026-11": {
-          "ec": 2,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -5068,11 +5047,11 @@
           "total": 158
         },
         "2026-11": {
-          "ec": 8,
-          "tob": 1742,
+          "ec": 0,
+          "tob": 210,
           "overseas": 0,
-          "other": 11,
-          "total": 1761
+          "other": 10,
+          "total": 220
         }
       }
     },
@@ -5118,10 +5097,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 190,
+          "tob": 156,
           "overseas": 0,
           "other": 0,
-          "total": 190
+          "total": 156
         }
       }
     },
@@ -5180,11 +5159,11 @@
           "total": 13727
         },
         "2026-11": {
-          "ec": 1532,
-          "tob": 9680,
+          "ec": 750,
+          "tob": 8132,
           "overseas": 0,
-          "other": 842,
-          "total": 12054
+          "other": 157,
+          "total": 9039
         }
       }
     },
@@ -5222,11 +5201,11 @@
           "total": 4444
         },
         "2026-11": {
-          "ec": 637,
-          "tob": 2842,
+          "ec": 230,
+          "tob": 2264,
           "overseas": 0,
-          "other": 296,
-          "total": 3775
+          "other": 67,
+          "total": 2561
         }
       }
     },
@@ -5271,11 +5250,11 @@
           "total": 30995
         },
         "2026-11": {
-          "ec": 4113,
-          "tob": 43508,
+          "ec": 1834,
+          "tob": 29697,
           "overseas": 0,
-          "other": 2633,
-          "total": 50254
+          "other": 939,
+          "total": 32470
         }
       }
     },
@@ -5306,11 +5285,11 @@
           "total": 51
         },
         "2026-11": {
-          "ec": 82,
+          "ec": 33,
           "tob": 0,
           "overseas": 0,
-          "other": 22,
-          "total": 104
+          "other": 0,
+          "total": 33
         }
       }
     },
@@ -5334,27 +5313,19 @@
           "total": 1219
         },
         "2026-11": {
-          "ec": 1065,
-          "tob": 91,
+          "ec": 705,
+          "tob": 72,
           "overseas": 0,
-          "other": 1,
-          "total": 1157
+          "other": 0,
+          "total": 777
         }
       }
     },
     {
       "sku_code": "4580805241311",
       "sku_name": "ぷにっこ アニマル キュートなおしりシリーズ 6箱セット",
-      "first_shipment_date": "2026-11-27",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 3,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 3
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805241359",
@@ -5538,10 +5509,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 220,
+          "tob": 50,
           "overseas": 0,
           "other": 0,
-          "total": 220
+          "total": 50
         }
       }
     },
@@ -5594,10 +5565,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 305,
+          "tob": 155,
           "overseas": 0,
           "other": 20,
-          "total": 325
+          "total": 175
         }
       }
     },
@@ -5649,11 +5620,11 @@
           "total": 514
         },
         "2026-11": {
-          "ec": 40,
-          "tob": 939,
+          "ec": 19,
+          "tob": 440,
           "overseas": 0,
-          "other": 145,
-          "total": 1124
+          "other": 25,
+          "total": 484
         }
       }
     },
@@ -5734,10 +5705,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 262,
+          "tob": 44,
           "overseas": 0,
-          "other": 45,
-          "total": 307
+          "other": 0,
+          "total": 44
         }
       }
     },
@@ -6252,10 +6223,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 3,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 3
+          "total": 2
         }
       }
     },
@@ -6308,10 +6279,10 @@
         },
         "2026-11": {
           "ec": 1,
-          "tob": 3,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 4
+          "total": 1
         }
       }
     },
@@ -6417,13 +6388,6 @@
           "overseas": 0,
           "other": 6,
           "total": 6
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 12,
-          "overseas": 0,
-          "other": 0,
-          "total": 12
         }
       }
     },
@@ -6510,11 +6474,11 @@
           "total": 931
         },
         "2026-11": {
-          "ec": 1,
-          "tob": 1613,
+          "ec": 0,
+          "tob": 660,
           "overseas": 0,
-          "other": 145,
-          "total": 1759
+          "other": 25,
+          "total": 685
         }
       }
     },
@@ -6546,10 +6510,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 2220,
+          "tob": 630,
           "overseas": 0,
-          "other": 135,
-          "total": 2355
+          "other": 25,
+          "total": 655
         }
       }
     },
@@ -6581,10 +6545,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 1385,
+          "tob": 510,
           "overseas": 0,
-          "other": 65,
-          "total": 1450
+          "other": 10,
+          "total": 520
         }
       }
     },
@@ -6616,10 +6580,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 1276,
+          "tob": 304,
           "overseas": 0,
-          "other": 100,
-          "total": 1376
+          "other": 10,
+          "total": 314
         }
       }
     },
@@ -6671,11 +6635,11 @@
           "total": 276
         },
         "2026-11": {
-          "ec": 53,
-          "tob": 301,
+          "ec": 24,
+          "tob": 60,
           "overseas": 0,
-          "other": 100,
-          "total": 454
+          "other": 10,
+          "total": 94
         }
       }
     },
@@ -6713,11 +6677,11 @@
           "total": 342
         },
         "2026-11": {
-          "ec": 98,
-          "tob": 691,
+          "ec": 36,
+          "tob": 253,
           "overseas": 0,
-          "other": 149,
-          "total": 938
+          "other": 25,
+          "total": 314
         }
       }
     },
@@ -6763,10 +6727,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 920,
+          "tob": 503,
           "overseas": 0,
-          "other": 135,
-          "total": 1055
+          "other": 25,
+          "total": 528
         }
       }
     },
@@ -6818,11 +6782,11 @@
           "total": 869
         },
         "2026-11": {
-          "ec": 55,
-          "tob": 1119,
+          "ec": 22,
+          "tob": 637,
           "overseas": 0,
-          "other": 26,
-          "total": 1200
+          "other": 10,
+          "total": 669
         }
       }
     },
@@ -6867,11 +6831,11 @@
           "total": 982
         },
         "2026-11": {
-          "ec": 34,
-          "tob": 1640,
+          "ec": 14,
+          "tob": 778,
           "overseas": 0,
-          "other": 142,
-          "total": 1816
+          "other": 25,
+          "total": 817
         }
       }
     },
@@ -6909,11 +6873,11 @@
           "total": 624
         },
         "2026-11": {
-          "ec": 10,
-          "tob": 648,
+          "ec": 7,
+          "tob": 383,
           "overseas": 0,
-          "other": 115,
-          "total": 773
+          "other": 25,
+          "total": 415
         }
       }
     },
@@ -6951,11 +6915,11 @@
           "total": 765
         },
         "2026-11": {
-          "ec": 19,
-          "tob": 795,
+          "ec": 8,
+          "tob": 443,
           "overseas": 0,
-          "other": 130,
-          "total": 944
+          "other": 25,
+          "total": 476
         }
       }
     },
@@ -7005,11 +6969,11 @@
           "total": 76
         },
         "2026-11": {
-          "ec": 10,
-          "tob": 18,
+          "ec": 6,
+          "tob": 8,
           "overseas": 0,
-          "other": 1,
-          "total": 29
+          "other": 0,
+          "total": 14
         }
       }
     },
@@ -7033,11 +6997,11 @@
           "total": 5819
         },
         "2026-11": {
-          "ec": 32,
-          "tob": 1439,
+          "ec": 16,
+          "tob": 855,
           "overseas": 0,
-          "other": 270,
-          "total": 1741
+          "other": 79,
+          "total": 950
         }
       }
     },
@@ -7059,13 +7023,6 @@
           "overseas": 0,
           "other": 0,
           "total": 7
-        },
-        "2026-11": {
-          "ec": 3,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 3
         }
       }
     },
@@ -7103,11 +7060,11 @@
           "total": 7894
         },
         "2026-11": {
-          "ec": 702,
-          "tob": 1969,
+          "ec": 1,
+          "tob": 661,
           "overseas": 0,
-          "other": 782,
-          "total": 3453
+          "other": 210,
+          "total": 872
         }
       }
     },
@@ -7138,11 +7095,11 @@
           "total": 6736
         },
         "2026-11": {
-          "ec": 1205,
-          "tob": 2113,
+          "ec": 1,
+          "tob": 840,
           "overseas": 0,
-          "other": 675,
-          "total": 3993
+          "other": 0,
+          "total": 841
         }
       }
     },
@@ -7187,11 +7144,11 @@
           "total": 2717
         },
         "2026-11": {
-          "ec": 26,
-          "tob": 710,
+          "ec": 13,
+          "tob": 620,
           "overseas": 0,
-          "other": 2,
-          "total": 738
+          "other": 0,
+          "total": 633
         }
       }
     },
@@ -7234,13 +7191,6 @@
           "overseas": 0,
           "other": 0,
           "total": 5
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 0,
-          "overseas": 0,
-          "other": 2,
-          "total": 2
         }
       }
     },
@@ -7257,11 +7207,11 @@
           "total": 505
         },
         "2026-11": {
-          "ec": 22,
-          "tob": 209,
+          "ec": 13,
+          "tob": 201,
           "overseas": 0,
-          "other": 13,
-          "total": 244
+          "other": 0,
+          "total": 214
         }
       }
     },
@@ -7278,11 +7228,11 @@
           "total": 1114
         },
         "2026-11": {
-          "ec": 51,
-          "tob": 223,
+          "ec": 37,
+          "tob": 205,
           "overseas": 0,
-          "other": 11,
-          "total": 285
+          "other": 0,
+          "total": 242
         }
       }
     },
@@ -7299,11 +7249,11 @@
           "total": 706
         },
         "2026-11": {
-          "ec": 34,
-          "tob": 215,
+          "ec": 20,
+          "tob": 204,
           "overseas": 0,
-          "other": 9,
-          "total": 258
+          "other": 0,
+          "total": 224
         }
       }
     },
@@ -7320,11 +7270,11 @@
           "total": 478
         },
         "2026-11": {
-          "ec": 26,
-          "tob": 201,
+          "ec": 19,
+          "tob": 197,
           "overseas": 0,
-          "other": 9,
-          "total": 236
+          "other": 0,
+          "total": 216
         }
       }
     },
@@ -7362,11 +7312,11 @@
           "total": 16
         },
         "2026-11": {
-          "ec": 8,
+          "ec": 6,
           "tob": 576,
           "overseas": 0,
-          "other": 1,
-          "total": 585
+          "other": 0,
+          "total": 582
         }
       }
     },
@@ -7404,11 +7354,11 @@
           "total": 16
         },
         "2026-11": {
-          "ec": 7,
+          "ec": 5,
           "tob": 576,
           "overseas": 0,
-          "other": 1,
-          "total": 584
+          "other": 0,
+          "total": 581
         }
       }
     },
@@ -7432,11 +7382,11 @@
           "total": 1203
         },
         "2026-11": {
-          "ec": 29,
-          "tob": 20,
+          "ec": 15,
+          "tob": 10,
           "overseas": 0,
-          "other": 18,
-          "total": 67
+          "other": 0,
+          "total": 25
         }
       }
     },
@@ -7460,11 +7410,11 @@
           "total": 1206
         },
         "2026-11": {
-          "ec": 17,
-          "tob": 130,
+          "ec": 11,
+          "tob": 10,
           "overseas": 0,
-          "other": 18,
-          "total": 165
+          "other": 0,
+          "total": 21
         }
       }
     },
@@ -7495,11 +7445,11 @@
           "total": 6
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 2
         }
       }
     },
@@ -7557,10 +7507,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 139,
+          "tob": 88,
           "overseas": 0,
           "other": 0,
-          "total": 139
+          "total": 88
         }
       }
     },
@@ -7606,10 +7556,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 81,
+          "tob": 80,
           "overseas": 0,
           "other": 0,
-          "total": 81
+          "total": 80
         }
       }
     },
@@ -7655,10 +7605,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 81,
+          "tob": 80,
           "overseas": 0,
           "other": 0,
-          "total": 81
+          "total": 80
         }
       }
     },
@@ -7704,10 +7654,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 81,
+          "tob": 80,
           "overseas": 0,
           "other": 0,
-          "total": 81
+          "total": 80
         }
       }
     },
@@ -7752,11 +7702,11 @@
           "total": 11447
         },
         "2026-11": {
-          "ec": 21,
-          "tob": 618,
+          "ec": 5,
+          "tob": 308,
           "overseas": 0,
-          "other": 20,
-          "total": 659
+          "other": 0,
+          "total": 313
         }
       }
     },
@@ -7794,11 +7744,11 @@
           "total": 46
         },
         "2026-11": {
-          "ec": 22,
+          "ec": 11,
           "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 23
+          "other": 0,
+          "total": 11
         }
       }
     },
@@ -7830,10 +7780,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 96,
+          "tob": 95,
           "overseas": 0,
           "other": 0,
-          "total": 96
+          "total": 95
         }
       }
     },
@@ -7858,10 +7808,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 96,
+          "tob": 95,
           "overseas": 0,
           "other": 0,
-          "total": 96
+          "total": 95
         }
       }
     },
@@ -7892,11 +7842,11 @@
           "total": 36
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 105,
+          "ec": 0,
+          "tob": 104,
           "overseas": 0,
           "other": 0,
-          "total": 108
+          "total": 104
         }
       }
     },
@@ -7928,10 +7878,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 109,
+          "tob": 108,
           "overseas": 0,
           "other": 0,
-          "total": 109
+          "total": 108
         }
       }
     },
@@ -7963,10 +7913,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 101,
+          "tob": 100,
           "overseas": 0,
           "other": 0,
-          "total": 101
+          "total": 100
         }
       }
     },
@@ -7997,11 +7947,11 @@
           "total": 92
         },
         "2026-11": {
-          "ec": 1,
-          "tob": 102,
+          "ec": 0,
+          "tob": 101,
           "overseas": 0,
           "other": 0,
-          "total": 103
+          "total": 101
         }
       }
     },
@@ -8033,10 +7983,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 101,
+          "tob": 100,
           "overseas": 0,
           "other": 0,
-          "total": 101
+          "total": 100
         }
       }
     },
@@ -8082,10 +8032,10 @@
         },
         "2026-11": {
           "ec": 1,
-          "tob": 65,
+          "tob": 40,
           "overseas": 0,
           "other": 0,
-          "total": 66
+          "total": 41
         }
       }
     },
@@ -8137,10 +8087,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 141,
+          "tob": 99,
           "overseas": 0,
           "other": 0,
-          "total": 141
+          "total": 99
         }
       }
     },
@@ -8185,11 +8135,11 @@
           "total": 636
         },
         "2026-11": {
-          "ec": 1,
-          "tob": 115,
+          "ec": 0,
+          "tob": 96,
           "overseas": 0,
           "other": 0,
-          "total": 116
+          "total": 96
         }
       }
     },
@@ -8238,11 +8188,11 @@
           "total": 2221
         },
         "2026-11": {
-          "ec": 53,
-          "tob": 42985,
+          "ec": 28,
+          "tob": 989,
           "overseas": 0,
-          "other": 67,
-          "total": 43105
+          "other": 30,
+          "total": 1047
         }
       }
     },
@@ -8273,11 +8223,11 @@
           "total": 6
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 2
         }
       }
     },
@@ -8322,11 +8272,11 @@
           "total": 230
         },
         "2026-11": {
-          "ec": 6,
-          "tob": 277,
+          "ec": 3,
+          "tob": 245,
           "overseas": 0,
-          "other": 10,
-          "total": 293
+          "other": 0,
+          "total": 248
         }
       }
     },
@@ -8371,11 +8321,11 @@
           "total": 230
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 264,
+          "ec": 1,
+          "tob": 231,
           "overseas": 0,
-          "other": 11,
-          "total": 278
+          "other": 0,
+          "total": 232
         }
       }
     },
@@ -8413,11 +8363,11 @@
           "total": 1737
         },
         "2026-11": {
-          "ec": 205,
-          "tob": 51985,
+          "ec": 105,
+          "tob": 1175,
           "overseas": 0,
-          "other": 66,
-          "total": 52256
+          "other": 30,
+          "total": 1310
         }
       }
     },
@@ -8455,11 +8405,11 @@
           "total": 7
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 4,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 4
         }
       }
     },
@@ -8589,10 +8539,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 22724,
+          "tob": 18,
           "overseas": 0,
           "other": 0,
-          "total": 22724
+          "total": 18
         }
       }
     },
@@ -8638,10 +8588,10 @@
         },
         "2026-11": {
           "ec": 296,
-          "tob": 20988,
+          "tob": 202,
           "overseas": 0,
           "other": 0,
-          "total": 21284
+          "total": 498
         }
       }
     },
@@ -8721,11 +8671,11 @@
           "total": 26562
         },
         "2026-11": {
-          "ec": 5258,
-          "tob": 36884,
+          "ec": 2403,
+          "tob": 20568,
           "overseas": 0,
-          "other": 3013,
-          "total": 45155
+          "other": 421,
+          "total": 23392
         }
       }
     },
@@ -8742,11 +8692,11 @@
           "total": 246
         },
         "2026-11": {
-          "ec": 136,
+          "ec": 74,
           "tob": 0,
           "overseas": 0,
-          "other": 32,
-          "total": 168
+          "other": 0,
+          "total": 74
         }
       }
     },
@@ -8770,11 +8720,11 @@
           "total": 19092
         },
         "2026-11": {
-          "ec": 1466,
-          "tob": 22641,
+          "ec": 583,
+          "tob": 16758,
           "overseas": 0,
-          "other": 1983,
-          "total": 26090
+          "other": 410,
+          "total": 17751
         }
       }
     },
@@ -8791,11 +8741,11 @@
           "total": 65
         },
         "2026-11": {
-          "ec": 19,
+          "ec": 11,
           "tob": 0,
           "overseas": 0,
-          "other": 9,
-          "total": 28
+          "other": 0,
+          "total": 11
         }
       }
     },
@@ -8820,10 +8770,10 @@
         },
         "2026-11": {
           "ec": 660,
-          "tob": 2801,
+          "tob": 2106,
           "overseas": 0,
-          "other": 480,
-          "total": 3941
+          "other": 310,
+          "total": 3076
         }
       }
     },
@@ -8868,11 +8818,11 @@
           "total": 16329
         },
         "2026-11": {
-          "ec": 4523,
-          "tob": 25486,
+          "ec": 2156,
+          "tob": 13439,
           "overseas": 0,
-          "other": 2494,
-          "total": 32503
+          "other": 412,
+          "total": 16007
         }
       }
     },
@@ -8896,11 +8846,11 @@
           "total": 138
         },
         "2026-11": {
-          "ec": 90,
+          "ec": 49,
           "tob": 0,
           "overseas": 0,
-          "other": 16,
-          "total": 106
+          "other": 0,
+          "total": 49
         }
       }
     },
@@ -8984,11 +8934,11 @@
           "total": 710
         },
         "2026-11": {
-          "ec": 147,
-          "tob": 610,
+          "ec": 50,
+          "tob": 478,
           "overseas": 0,
-          "other": 140,
-          "total": 897
+          "other": 32,
+          "total": 560
         }
       }
     },
@@ -9019,10 +8969,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 180,
+          "tob": 70,
           "overseas": 0,
-          "other": 45,
-          "total": 225
+          "other": 0,
+          "total": 70
         }
       }
     },
@@ -9047,54 +8997,30 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 30,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 30
+          "total": 10
         }
       }
     },
     {
       "sku_code": "4580805242189",
       "sku_name": "ぷにっこ シャインマスカットゼリー",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 140,
-          "overseas": 0,
-          "other": 0,
-          "total": 140
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242196",
       "sku_name": "ぷにっこ 初恋チェリーミニケーキ",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 120,
-          "overseas": 0,
-          "other": 0,
-          "total": 120
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242202",
       "sku_name": "ぷにっこ ココナッツクリームトースト",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 100,
-          "overseas": 0,
-          "other": 0,
-          "total": 100
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242233",
@@ -9128,13 +9054,6 @@
           "overseas": 0,
           "other": 4,
           "total": 85
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -9166,10 +9085,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 470,
+          "tob": 190,
           "overseas": 0,
           "other": 0,
-          "total": 470
+          "total": 190
         }
       }
     },
@@ -9201,10 +9120,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 381,
+          "tob": 261,
           "overseas": 0,
           "other": 0,
-          "total": 381
+          "total": 261
         }
       }
     },
@@ -9236,10 +9155,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 321,
+          "tob": 230,
           "overseas": 0,
           "other": 20,
-          "total": 341
+          "total": 250
         }
       }
     },
@@ -9271,10 +9190,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 390,
+          "tob": 250,
           "overseas": 0,
           "other": 20,
-          "total": 410
+          "total": 270
         }
       }
     },
@@ -9299,10 +9218,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 30,
+          "tob": 20,
           "overseas": 0,
           "other": 0,
-          "total": 30
+          "total": 20
         }
       }
     },
@@ -9327,10 +9246,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 369,
+          "tob": 179,
           "overseas": 0,
           "other": 0,
-          "total": 369
+          "total": 179
         }
       }
     },
@@ -9355,10 +9274,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 819,
+          "tob": 175,
           "overseas": 0,
           "other": 0,
-          "total": 819
+          "total": 175
         }
       }
     },
@@ -9453,10 +9372,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 142,
+          "tob": 111,
           "overseas": 0,
           "other": 0,
-          "total": 142
+          "total": 111
         }
       }
     },
@@ -9481,10 +9400,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 135,
+          "tob": 70,
           "overseas": 0,
-          "other": 65,
-          "total": 200
+          "other": 0,
+          "total": 70
         }
       }
     },
@@ -9509,10 +9428,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 210,
+          "tob": 20,
           "overseas": 0,
-          "other": 45,
-          "total": 255
+          "other": 0,
+          "total": 20
         }
       }
     },
@@ -9534,13 +9453,6 @@
           "overseas": 0,
           "other": 0,
           "total": 40
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 20,
-          "overseas": 0,
-          "other": 0,
-          "total": 20
         }
       }
     },
@@ -9565,124 +9477,60 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 390,
+          "tob": 200,
           "overseas": 0,
-          "other": 45,
-          "total": 435
+          "other": 0,
+          "total": 200
         }
       }
     },
     {
       "sku_code": "4580805242394",
       "sku_name": "ぷにっこ 桃のクリームサンド",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 70,
-          "overseas": 0,
-          "other": 0,
-          "total": 70
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242400",
       "sku_name": "ぷにっこ シャインマスカットケーキ",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 150,
-          "overseas": 0,
-          "other": 0,
-          "total": 150
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242417",
       "sku_name": "ぷにっこ ミントチェリーのカップケーキ",
-      "first_shipment_date": "2026-11-26",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 70,
-          "overseas": 0,
-          "other": 0,
-          "total": 70
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242424",
       "sku_name": "ぷにっこ ミントティーのケーキ",
-      "first_shipment_date": "2026-11-26",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 20,
-          "overseas": 0,
-          "other": 0,
-          "total": 20
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242431",
       "sku_name": "ぷにっこ ぶどうのジャムパン",
-      "first_shipment_date": "2026-11-26",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 70,
-          "overseas": 0,
-          "other": 0,
-          "total": 70
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242448",
       "sku_name": "ぷにっこ チェリージャムのクリームサンド",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 160,
-          "overseas": 0,
-          "other": 0,
-          "total": 160
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242455",
       "sku_name": "ぷにっこ ベリーのアイスカップ",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 30,
-          "overseas": 0,
-          "other": 0,
-          "total": 30
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242462",
       "sku_name": "ぷにっこ ひまわりサンドケーキ",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 80,
-          "overseas": 0,
-          "other": 0,
-          "total": 80
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805242479",
@@ -9711,11 +9559,11 @@
           "total": 354
         },
         "2026-11": {
-          "ec": 8,
-          "tob": 691,
+          "ec": 4,
+          "tob": 333,
           "overseas": 0,
-          "other": 128,
-          "total": 827
+          "other": 25,
+          "total": 362
         }
       }
     },
@@ -9747,10 +9595,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 847,
+          "tob": 430,
           "overseas": 0,
-          "other": 125,
-          "total": 972
+          "other": 25,
+          "total": 455
         }
       }
     },
@@ -9782,10 +9630,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 583,
+          "tob": 303,
           "overseas": 0,
-          "other": 115,
-          "total": 698
+          "other": 25,
+          "total": 328
         }
       }
     },
@@ -9817,10 +9665,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 470,
+          "tob": 110,
           "overseas": 0,
           "other": 0,
-          "total": 470
+          "total": 110
         }
       }
     },
@@ -9852,10 +9700,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 1035,
+          "tob": 458,
           "overseas": 0,
-          "other": 95,
-          "total": 1130
+          "other": 20,
+          "total": 478
         }
       }
     },
@@ -9880,10 +9728,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 692,
+          "tob": 490,
           "overseas": 0,
-          "other": 85,
-          "total": 777
+          "other": 10,
+          "total": 500
         }
       }
     },
@@ -9908,10 +9756,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 627,
+          "tob": 283,
           "overseas": 0,
-          "other": 100,
-          "total": 727
+          "other": 10,
+          "total": 293
         }
       }
     },
@@ -9943,10 +9791,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 70,
+          "tob": 20,
           "overseas": 0,
           "other": 0,
-          "total": 70
+          "total": 20
         }
       }
     },
@@ -9977,11 +9825,11 @@
           "total": 12
         },
         "2026-11": {
-          "ec": 13,
+          "ec": 10,
           "tob": 50,
           "overseas": 0,
-          "other": 1,
-          "total": 64
+          "other": 0,
+          "total": 60
         }
       }
     },
@@ -10012,11 +9860,11 @@
           "total": 349
         },
         "2026-11": {
-          "ec": 37,
-          "tob": 667,
+          "ec": 14,
+          "tob": 343,
           "overseas": 0,
-          "other": 120,
-          "total": 824
+          "other": 25,
+          "total": 382
         }
       }
     },
@@ -10047,11 +9895,11 @@
           "total": 52
         },
         "2026-11": {
-          "ec": 41,
+          "ec": 25,
           "tob": 0,
           "overseas": 0,
-          "other": 11,
-          "total": 52
+          "other": 0,
+          "total": 25
         }
       }
     },
@@ -10082,11 +9930,11 @@
           "total": 51
         },
         "2026-11": {
-          "ec": 41,
-          "tob": 130,
+          "ec": 20,
+          "tob": 10,
           "overseas": 0,
-          "other": 9,
-          "total": 180
+          "other": 0,
+          "total": 30
         }
       }
     },
@@ -10117,11 +9965,11 @@
           "total": 263
         },
         "2026-11": {
-          "ec": 17,
-          "tob": 479,
+          "ec": 13,
+          "tob": 233,
           "overseas": 0,
-          "other": 128,
-          "total": 624
+          "other": 25,
+          "total": 271
         }
       }
     },
@@ -10152,11 +10000,11 @@
           "total": 38
         },
         "2026-11": {
-          "ec": 29,
-          "tob": 70,
+          "ec": 18,
+          "tob": 30,
           "overseas": 0,
-          "other": 10,
-          "total": 109
+          "other": 0,
+          "total": 48
         }
       }
     },
@@ -10187,11 +10035,11 @@
           "total": 481
         },
         "2026-11": {
-          "ec": 34,
-          "tob": 664,
+          "ec": 21,
+          "tob": 353,
           "overseas": 0,
-          "other": 120,
-          "total": 818
+          "other": 25,
+          "total": 399
         }
       }
     },
@@ -10222,11 +10070,11 @@
           "total": 320
         },
         "2026-11": {
-          "ec": 104,
-          "tob": 221,
+          "ec": 35,
+          "tob": 70,
           "overseas": 0,
-          "other": 34,
-          "total": 359
+          "other": 0,
+          "total": 105
         }
       }
     },
@@ -10267,11 +10115,11 @@
           "total": 774
         },
         "2026-11": {
-          "ec": 51,
-          "tob": 84,
+          "ec": 41,
+          "tob": 80,
           "overseas": 0,
-          "other": 25,
-          "total": 160
+          "other": 0,
+          "total": 121
         }
       }
     },
@@ -10288,11 +10136,11 @@
           "total": 3184
         },
         "2026-11": {
-          "ec": 321,
-          "tob": 168,
+          "ec": 317,
+          "tob": 128,
           "overseas": 0,
-          "other": 25,
-          "total": 514
+          "other": 0,
+          "total": 445
         }
       }
     },
@@ -10309,11 +10157,11 @@
           "total": 723
         },
         "2026-11": {
-          "ec": 52,
-          "tob": 94,
+          "ec": 36,
+          "tob": 85,
           "overseas": 0,
-          "other": 26,
-          "total": 172
+          "other": 0,
+          "total": 121
         }
       }
     },
@@ -10330,11 +10178,11 @@
           "total": 811
         },
         "2026-11": {
-          "ec": 207,
-          "tob": 360,
+          "ec": 107,
+          "tob": 220,
           "overseas": 0,
-          "other": 153,
-          "total": 720
+          "other": 1,
+          "total": 328
         }
       }
     },
@@ -10351,11 +10199,11 @@
           "total": 972
         },
         "2026-11": {
-          "ec": 161,
-          "tob": 392,
+          "ec": 87,
+          "tob": 240,
           "overseas": 0,
-          "other": 147,
-          "total": 700
+          "other": 1,
+          "total": 328
         }
       }
     },
@@ -10372,11 +10220,11 @@
           "total": 886
         },
         "2026-11": {
-          "ec": 118,
-          "tob": 440,
+          "ec": 59,
+          "tob": 240,
           "overseas": 0,
-          "other": 140,
-          "total": 698
+          "other": 1,
+          "total": 300
         }
       }
     },
@@ -10393,11 +10241,11 @@
           "total": 926
         },
         "2026-11": {
-          "ec": 200,
-          "tob": 435,
+          "ec": 87,
+          "tob": 245,
           "overseas": 0,
-          "other": 157,
-          "total": 792
+          "other": 1,
+          "total": 333
         }
       }
     },
@@ -10416,16 +10264,8 @@
     {
       "sku_code": "4580805241915",
       "sku_name": "ぷにっこ mojojojo",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 16920,
-          "overseas": 0,
-          "other": 0,
-          "total": 16920
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805241922",
@@ -10525,11 +10365,11 @@
           "total": 638
         },
         "2026-11": {
-          "ec": 49,
-          "tob": 742,
+          "ec": 27,
+          "tob": 480,
           "overseas": 0,
-          "other": 105,
-          "total": 896
+          "other": 10,
+          "total": 517
         }
       }
     },
@@ -10574,11 +10414,11 @@
           "total": 602
         },
         "2026-11": {
-          "ec": 45,
-          "tob": 587,
+          "ec": 22,
+          "tob": 420,
           "overseas": 0,
-          "other": 133,
-          "total": 765
+          "other": 25,
+          "total": 467
         }
       }
     },
@@ -10602,11 +10442,11 @@
           "total": 541
         },
         "2026-11": {
-          "ec": 95,
-          "tob": 590,
+          "ec": 46,
+          "tob": 290,
           "overseas": 0,
-          "other": 141,
-          "total": 826
+          "other": 25,
+          "total": 361
         }
       }
     },
@@ -10631,10 +10471,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 320,
+          "tob": 230,
           "overseas": 0,
-          "other": 65,
-          "total": 385
+          "other": 20,
+          "total": 250
         }
       }
     },
@@ -10665,11 +10505,11 @@
           "total": 419
         },
         "2026-11": {
-          "ec": 23,
-          "tob": 604,
+          "ec": 11,
+          "tob": 253,
           "overseas": 0,
-          "other": 128,
-          "total": 755
+          "other": 25,
+          "total": 289
         }
       }
     },
@@ -10693,11 +10533,11 @@
           "total": 591
         },
         "2026-11": {
-          "ec": 37,
-          "tob": 715,
+          "ec": 15,
+          "tob": 340,
           "overseas": 0,
-          "other": 124,
-          "total": 876
+          "other": 25,
+          "total": 380
         }
       }
     },
@@ -10728,11 +10568,11 @@
           "total": 303
         },
         "2026-11": {
-          "ec": 7,
-          "tob": 296,
+          "ec": 4,
+          "tob": 200,
           "overseas": 0,
-          "other": 97,
-          "total": 400
+          "other": 20,
+          "total": 224
         }
       }
     },
@@ -10757,10 +10597,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 134,
+          "tob": 74,
           "overseas": 0,
           "other": 0,
-          "total": 134
+          "total": 74
         }
       }
     },
@@ -10785,10 +10625,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 74,
+          "tob": 64,
           "overseas": 0,
           "other": 0,
-          "total": 74
+          "total": 64
         }
       }
     },
@@ -10819,11 +10659,11 @@
           "total": 653
         },
         "2026-11": {
-          "ec": 75,
-          "tob": 832,
+          "ec": 35,
+          "tob": 410,
           "overseas": 0,
-          "other": 118,
-          "total": 1025
+          "other": 25,
+          "total": 470
         }
       }
     },
@@ -10848,10 +10688,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 74,
+          "tob": 64,
           "overseas": 0,
           "other": 0,
-          "total": 74
+          "total": 64
         }
       }
     },
@@ -10875,11 +10715,11 @@
           "total": 675
         },
         "2026-11": {
-          "ec": 39,
-          "tob": 764,
+          "ec": 16,
+          "tob": 426,
           "overseas": 0,
-          "other": 132,
-          "total": 935
+          "other": 25,
+          "total": 467
         }
       }
     },
@@ -10904,10 +10744,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 130,
+          "tob": 100,
           "overseas": 0,
           "other": 0,
-          "total": 130
+          "total": 100
         }
       }
     },
@@ -10932,10 +10772,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 590,
+          "tob": 440,
           "overseas": 0,
           "other": 20,
-          "total": 610
+          "total": 460
         }
       }
     },
@@ -10959,11 +10799,11 @@
           "total": 956
         },
         "2026-11": {
-          "ec": 145,
-          "tob": 1045,
+          "ec": 58,
+          "tob": 550,
           "overseas": 0,
-          "other": 159,
-          "total": 1349
+          "other": 25,
+          "total": 633
         }
       }
     },
@@ -10987,11 +10827,11 @@
           "total": 654
         },
         "2026-11": {
-          "ec": 65,
-          "tob": 735,
+          "ec": 29,
+          "tob": 410,
           "overseas": 0,
-          "other": 133,
-          "total": 933
+          "other": 25,
+          "total": 464
         }
       }
     },
@@ -11016,10 +10856,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 380,
+          "tob": 330,
           "overseas": 0,
           "other": 20,
-          "total": 400
+          "total": 350
         }
       }
     },
@@ -11050,11 +10890,11 @@
           "total": 448
         },
         "2026-11": {
-          "ec": 10,
-          "tob": 477,
+          "ec": 5,
+          "tob": 277,
           "overseas": 0,
-          "other": 79,
-          "total": 566
+          "other": 20,
+          "total": 302
         }
       }
     },
@@ -11085,11 +10925,11 @@
           "total": 154
         },
         "2026-11": {
-          "ec": 32,
-          "tob": 340,
+          "ec": 13,
+          "tob": 100,
           "overseas": 0,
-          "other": 6,
-          "total": 378
+          "other": 0,
+          "total": 113
         }
       }
     },
@@ -11106,11 +10946,11 @@
           "total": 1802
         },
         "2026-11": {
-          "ec": 382,
-          "tob": 756,
+          "ec": 242,
+          "tob": 734,
           "overseas": 0,
-          "other": 33,
-          "total": 1171
+          "other": 25,
+          "total": 1001
         }
       }
     },
@@ -11127,11 +10967,11 @@
           "total": 1530
         },
         "2026-11": {
-          "ec": 238,
-          "tob": 1048,
+          "ec": 139,
+          "tob": 740,
           "overseas": 0,
-          "other": 92,
-          "total": 1378
+          "other": 25,
+          "total": 904
         }
       }
     },
@@ -11148,11 +10988,11 @@
           "total": 1333
         },
         "2026-11": {
-          "ec": 159,
-          "tob": 5,
+          "ec": 158,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 164
+          "total": 158
         }
       }
     },
@@ -11163,10 +11003,10 @@
       "monthly_shipments": {
         "2026-11": {
           "ec": 0,
-          "tob": 425,
+          "tob": 10,
           "overseas": 0,
-          "other": 45,
-          "total": 470
+          "other": 0,
+          "total": 10
         }
       }
     },
@@ -11177,10 +11017,10 @@
       "monthly_shipments": {
         "2026-11": {
           "ec": 0,
-          "tob": 350,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 350
+          "total": 10
         }
       }
     },
@@ -11191,10 +11031,10 @@
       "monthly_shipments": {
         "2026-11": {
           "ec": 0,
-          "tob": 375,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 375
+          "total": 10
         }
       }
     },
@@ -11205,10 +11045,10 @@
       "monthly_shipments": {
         "2026-11": {
           "ec": 0,
-          "tob": 275,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 275
+          "total": 10
         }
       }
     },
@@ -11219,10 +11059,10 @@
       "monthly_shipments": {
         "2026-11": {
           "ec": 0,
-          "tob": 235,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 235
+          "total": 10
         }
       }
     },
@@ -11233,10 +11073,10 @@
       "monthly_shipments": {
         "2026-11": {
           "ec": 0,
-          "tob": 215,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 215
+          "total": 10
         }
       }
     },
@@ -11247,10 +11087,10 @@
       "monthly_shipments": {
         "2026-11": {
           "ec": 0,
-          "tob": 420,
+          "tob": 10,
           "overseas": 0,
-          "other": 45,
-          "total": 465
+          "other": 0,
+          "total": 10
         }
       }
     },
@@ -11267,11 +11107,11 @@
           "total": 912
         },
         "2026-11": {
-          "ec": 279,
-          "tob": 644,
+          "ec": 153,
+          "tob": 402,
           "overseas": 0,
-          "other": 194,
-          "total": 1117
+          "other": 63,
+          "total": 618
         }
       }
     },
@@ -11288,11 +11128,11 @@
           "total": 655
         },
         "2026-11": {
-          "ec": 281,
-          "tob": 451,
+          "ec": 110,
+          "tob": 228,
           "overseas": 0,
-          "other": 221,
-          "total": 953
+          "other": 64,
+          "total": 402
         }
       }
     },
@@ -11309,11 +11149,11 @@
           "total": 606
         },
         "2026-11": {
-          "ec": 226,
-          "tob": 551,
+          "ec": 132,
+          "tob": 270,
           "overseas": 0,
-          "other": 209,
-          "total": 986
+          "other": 63,
+          "total": 465
         }
       }
     },
@@ -11330,11 +11170,11 @@
           "total": 388
         },
         "2026-11": {
-          "ec": 120,
-          "tob": 249,
+          "ec": 55,
+          "tob": 139,
           "overseas": 0,
-          "other": 167,
-          "total": 536
+          "other": 63,
+          "total": 257
         }
       }
     },
@@ -11377,16 +11217,8 @@
     {
       "sku_code": "4580805243421",
       "sku_name": "ぷにっこ ご当地シリーズ 広島限定 もみじ饅頭",
-      "first_shipment_date": "2026-11-24",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 2653,
-          "tob": 33,
-          "overseas": 0,
-          "other": 0,
-          "total": 2686
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "4580805243452",
@@ -11556,11 +11388,11 @@
       "first_shipment_date": "2026-11-10",
       "monthly_shipments": {
         "2026-11": {
-          "ec": 8772,
-          "tob": 15441,
+          "ec": 5715,
+          "tob": 437,
           "overseas": 0,
-          "other": 150,
-          "total": 24363
+          "other": 0,
+          "total": 6152
         }
       }
     },
@@ -11570,11 +11402,11 @@
       "first_shipment_date": "2026-11-11",
       "monthly_shipments": {
         "2026-11": {
-          "ec": 711,
+          "ec": 321,
           "tob": 0,
           "overseas": 0,
-          "other": 7,
-          "total": 718
+          "other": 0,
+          "total": 321
         }
       }
     },
@@ -11599,10 +11431,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 520,
+          "tob": 190,
           "overseas": 0,
           "other": 0,
-          "total": 520
+          "total": 190
         }
       }
     },
@@ -11627,10 +11459,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 520,
+          "tob": 190,
           "overseas": 0,
           "other": 0,
-          "total": 520
+          "total": 190
         }
       }
     },
@@ -11655,10 +11487,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 650,
+          "tob": 220,
           "overseas": 0,
           "other": 0,
-          "total": 650
+          "total": 220
         }
       }
     },
@@ -11676,10 +11508,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 215,
+          "tob": 120,
           "overseas": 0,
           "other": 0,
-          "total": 215
+          "total": 120
         }
       }
     },
@@ -11697,10 +11529,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 195,
+          "tob": 120,
           "overseas": 0,
           "other": 0,
-          "total": 195
+          "total": 120
         }
       }
     },
@@ -11724,11 +11556,11 @@
           "total": 15407
         },
         "2026-11": {
-          "ec": 980,
-          "tob": 823,
+          "ec": 685,
+          "tob": 625,
           "overseas": 0,
-          "other": 1,
-          "total": 1804
+          "other": 0,
+          "total": 1310
         }
       }
     },
@@ -11752,11 +11584,11 @@
           "total": 34
         },
         "2026-11": {
-          "ec": 35,
+          "ec": 25,
           "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 36
+          "other": 0,
+          "total": 25
         }
       }
     },
@@ -11827,13 +11659,6 @@
           "overseas": 0,
           "other": 0,
           "total": 3
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 4,
-          "overseas": 0,
-          "other": 0,
-          "total": 4
         }
       }
     },
@@ -11948,11 +11773,11 @@
           "total": 29
         },
         "2026-11": {
-          "ec": 8,
+          "ec": 3,
           "tob": 2,
           "overseas": 1,
           "other": 0,
-          "total": 11
+          "total": 6
         }
       }
     },
@@ -12023,13 +11848,6 @@
           "overseas": 0,
           "other": 0,
           "total": 37
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 4,
-          "overseas": 0,
-          "other": 0,
-          "total": 4
         }
       }
     },
@@ -12277,11 +12095,11 @@
           "total": 5
         },
         "2026-11": {
-          "ec": 6,
+          "ec": 1,
           "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 10
+          "total": 5
         }
       }
     },
@@ -12438,11 +12256,11 @@
           "total": 208
         },
         "2026-11": {
-          "ec": 14,
+          "ec": 11,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 14
+          "total": 11
         }
       }
     },
@@ -12598,11 +12416,11 @@
           "total": 261
         },
         "2026-11": {
-          "ec": 2,
-          "tob": 169,
+          "ec": 0,
+          "tob": 111,
           "overseas": 0,
           "other": 0,
-          "total": 171
+          "total": 111
         }
       }
     },
@@ -12682,11 +12500,11 @@
           "total": 122
         },
         "2026-11": {
-          "ec": 39,
-          "tob": 125,
+          "ec": 11,
+          "tob": 65,
           "overseas": 0,
           "other": 0,
-          "total": 164
+          "total": 76
         }
       }
     },
@@ -12766,11 +12584,11 @@
           "total": 94
         },
         "2026-11": {
-          "ec": 36,
-          "tob": 110,
+          "ec": 11,
+          "tob": 38,
           "overseas": 0,
           "other": 0,
-          "total": 146
+          "total": 49
         }
       }
     },
@@ -12850,11 +12668,11 @@
           "total": 41
         },
         "2026-11": {
-          "ec": 68,
-          "tob": 6,
+          "ec": 33,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 74
+          "total": 37
         }
       }
     },
@@ -13246,11 +13064,11 @@
           "total": 214
         },
         "2026-11": {
-          "ec": 11,
+          "ec": 0,
           "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 13
+          "total": 2
         }
       }
     },
@@ -13328,13 +13146,6 @@
           "overseas": 2,
           "other": 2,
           "total": 4324
-        },
-        "2026-11": {
-          "ec": 4,
-          "tob": 4,
-          "overseas": 0,
-          "other": 0,
-          "total": 8
         }
       }
     },
@@ -13412,13 +13223,6 @@
           "overseas": 10,
           "other": 0,
           "total": 720
-        },
-        "2026-11": {
-          "ec": 8,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 10
         }
       }
     },
@@ -13855,11 +13659,11 @@
           "total": 15
         },
         "2026-11": {
-          "ec": 23,
-          "tob": 2,
+          "ec": 12,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 25
+          "total": 12
         }
       }
     },
@@ -13939,11 +13743,11 @@
           "total": 7
         },
         "2026-11": {
-          "ec": 4,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 4
+          "total": 2
         }
       }
     },
@@ -14023,11 +13827,11 @@
           "total": 733
         },
         "2026-11": {
-          "ec": 8,
+          "ec": 7,
           "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 12
+          "total": 11
         }
       }
     },
@@ -14175,13 +13979,6 @@
           "overseas": 2,
           "other": 0,
           "total": 22
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -14560,13 +14357,6 @@
           "overseas": 0,
           "other": 0,
           "total": 249
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -15085,13 +14875,6 @@
           "overseas": 0,
           "other": 0,
           "total": 300
-        },
-        "2026-11": {
-          "ec": 2,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -15323,13 +15106,6 @@
           "overseas": 0,
           "other": 0,
           "total": 4
-        },
-        "2026-11": {
-          "ec": 2,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -15547,13 +15323,6 @@
           "overseas": 2,
           "other": 0,
           "total": 2492
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -15633,11 +15402,11 @@
           "total": 29
         },
         "2026-11": {
-          "ec": 4,
+          "ec": 1,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 4
+          "total": 1
         }
       }
     },
@@ -15717,11 +15486,11 @@
           "total": 784
         },
         "2026-11": {
-          "ec": 14,
-          "tob": 2,
+          "ec": 6,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 16
+          "total": 6
         }
       }
     },
@@ -15802,10 +15571,10 @@
         },
         "2026-11": {
           "ec": 2,
-          "tob": 2,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 4
+          "total": 2
         }
       }
     },
@@ -15883,13 +15652,6 @@
           "overseas": 2,
           "other": 0,
           "total": 3144
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -15997,11 +15759,11 @@
           "total": 112
         },
         "2026-11": {
-          "ec": 16,
+          "ec": 13,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 16
+          "total": 13
         }
       }
     },
@@ -16051,13 +15813,6 @@
           "overseas": 3,
           "other": 0,
           "total": 4
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -16289,13 +16044,6 @@
           "overseas": 0,
           "other": 0,
           "total": 608
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -16373,13 +16121,6 @@
           "overseas": 0,
           "other": 0,
           "total": 55
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -16457,13 +16198,6 @@
           "overseas": 0,
           "other": 0,
           "total": 395
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -16620,11 +16354,11 @@
           "total": 5
         },
         "2026-11": {
-          "ec": 18,
-          "tob": 6,
+          "ec": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 24
+          "total": 8
         }
       }
     },
@@ -16702,13 +16436,6 @@
           "overseas": 0,
           "other": 1,
           "total": 10
-        },
-        "2026-11": {
-          "ec": 1,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -16789,10 +16516,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 8,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 5
         }
       }
     },
@@ -16872,11 +16599,11 @@
           "total": 190
         },
         "2026-11": {
-          "ec": 55,
-          "tob": 60,
+          "ec": 26,
+          "tob": 25,
           "overseas": 0,
           "other": 0,
-          "total": 115
+          "total": 51
         }
       }
     },
@@ -16956,11 +16683,11 @@
           "total": 216
         },
         "2026-11": {
-          "ec": 97,
-          "tob": 130,
+          "ec": 22,
+          "tob": 68,
           "overseas": 0,
           "other": 50,
-          "total": 277
+          "total": 140
         }
       }
     },
@@ -17040,11 +16767,11 @@
           "total": 280
         },
         "2026-11": {
-          "ec": 95,
-          "tob": 85,
+          "ec": 27,
+          "tob": 51,
           "overseas": 0,
-          "other": 52,
-          "total": 232
+          "other": 50,
+          "total": 128
         }
       }
     },
@@ -17124,11 +16851,11 @@
           "total": 133
         },
         "2026-11": {
-          "ec": 30,
-          "tob": 96,
+          "ec": 13,
+          "tob": 27,
           "overseas": 0,
           "other": 0,
-          "total": 126
+          "total": 40
         }
       }
     },
@@ -17180,11 +16907,11 @@
           "total": 136
         },
         "2026-11": {
-          "ec": 103,
-          "tob": 95,
+          "ec": 55,
+          "tob": 45,
           "overseas": 0,
           "other": 0,
-          "total": 198
+          "total": 100
         }
       }
     },
@@ -17262,13 +16989,6 @@
           "overseas": 0,
           "other": 1,
           "total": 915
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 8,
-          "overseas": 0,
-          "other": 0,
-          "total": 8
         }
       }
     },
@@ -17349,10 +17069,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 8,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 2
         }
       }
     },
@@ -17649,11 +17369,11 @@
           "total": 362
         },
         "2026-11": {
-          "ec": 4,
+          "ec": 1,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 4
+          "total": 1
         }
       }
     },
@@ -17965,10 +17685,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 86,
+          "tob": 32,
           "overseas": 0,
           "other": 0,
-          "total": 86
+          "total": 32
         }
       }
     },
@@ -18048,11 +17768,11 @@
           "total": 556
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 35,
+          "ec": 0,
+          "tob": 11,
           "overseas": 0,
           "other": 0,
-          "total": 38
+          "total": 11
         }
       }
     },
@@ -18132,11 +17852,11 @@
           "total": 60
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 84,
+          "ec": 2,
+          "tob": 30,
           "overseas": 0,
           "other": 0,
-          "total": 87
+          "total": 32
         }
       }
     },
@@ -18216,11 +17936,11 @@
           "total": 440
         },
         "2026-11": {
-          "ec": 4,
-          "tob": 47,
+          "ec": 1,
+          "tob": 41,
           "overseas": 0,
           "other": 0,
-          "total": 51
+          "total": 42
         }
       }
     },
@@ -18300,11 +18020,11 @@
           "total": 1838
         },
         "2026-11": {
-          "ec": 2,
-          "tob": 27,
+          "ec": 0,
+          "tob": 6,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 6
         }
       }
     },
@@ -18384,11 +18104,11 @@
           "total": 1867
         },
         "2026-11": {
-          "ec": 4,
-          "tob": 62,
+          "ec": 1,
+          "tob": 27,
           "overseas": 0,
           "other": 0,
-          "total": 66
+          "total": 28
         }
       }
     },
@@ -18469,10 +18189,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 40,
+          "tob": 38,
           "overseas": 0,
           "other": 0,
-          "total": 40
+          "total": 38
         }
       }
     },
@@ -18552,11 +18272,11 @@
           "total": 210
         },
         "2026-11": {
-          "ec": 6,
-          "tob": 40,
+          "ec": 0,
+          "tob": 38,
           "overseas": 2,
           "other": 0,
-          "total": 48
+          "total": 40
         }
       }
     },
@@ -18637,10 +18357,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 46,
+          "tob": 39,
           "overseas": 0,
           "other": 0,
-          "total": 46
+          "total": 39
         }
       }
     },
@@ -18721,10 +18441,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 40,
+          "tob": 37,
           "overseas": 2,
           "other": 0,
-          "total": 42
+          "total": 39
         }
       }
     },
@@ -18966,10 +18686,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 9,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 9
+          "total": 2
         }
       }
     },
@@ -19259,11 +18979,11 @@
           "total": 86
         },
         "2026-11": {
-          "ec": 258,
-          "tob": 70,
+          "ec": 101,
+          "tob": 21,
           "overseas": 0,
           "other": 0,
-          "total": 328
+          "total": 122
         }
       }
     },
@@ -19343,11 +19063,11 @@
           "total": 242
         },
         "2026-11": {
-          "ec": 303,
-          "tob": 92,
+          "ec": 113,
+          "tob": 19,
           "overseas": 0,
           "other": 0,
-          "total": 395
+          "total": 132
         }
       }
     },
@@ -19427,11 +19147,11 @@
           "total": 55
         },
         "2026-11": {
-          "ec": 101,
-          "tob": 95,
+          "ec": 31,
+          "tob": 25,
           "overseas": 0,
           "other": 0,
-          "total": 196
+          "total": 56
         }
       }
     },
@@ -19511,11 +19231,11 @@
           "total": 40
         },
         "2026-11": {
-          "ec": 45,
-          "tob": 90,
+          "ec": 12,
+          "tob": 9,
           "overseas": 0,
           "other": 0,
-          "total": 135
+          "total": 21
         }
       }
     },
@@ -19595,11 +19315,11 @@
           "total": 500
         },
         "2026-11": {
-          "ec": 9,
-          "tob": 1251,
+          "ec": 7,
+          "tob": 176,
           "overseas": 0,
           "other": 0,
-          "total": 1260
+          "total": 183
         }
       }
     },
@@ -19680,10 +19400,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 9,
+          "tob": 7,
           "overseas": 0,
           "other": 0,
-          "total": 9
+          "total": 7
         }
       }
     },
@@ -19761,13 +19481,6 @@
           "overseas": 222,
           "other": 0,
           "total": 222
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 4,
-          "overseas": 0,
-          "other": 0,
-          "total": 4
         }
       }
     },
@@ -19929,13 +19642,6 @@
           "overseas": 218,
           "other": 0,
           "total": 228
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 6,
-          "overseas": 0,
-          "other": 0,
-          "total": 6
         }
       }
     },
@@ -20013,13 +19719,6 @@
           "overseas": 64,
           "other": 0,
           "total": 64
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 4,
-          "overseas": 0,
-          "other": 0,
-          "total": 4
         }
       }
     },
@@ -20090,13 +19789,6 @@
           "overseas": 601,
           "other": 0,
           "total": 601
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 3,
-          "overseas": 0,
-          "other": 0,
-          "total": 3
         }
       }
     },
@@ -20261,10 +19953,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 15,
+          "tob": 14,
           "overseas": 0,
           "other": 0,
-          "total": 15
+          "total": 14
         }
       }
     },
@@ -20342,13 +20034,6 @@
           "overseas": 0,
           "other": 0,
           "total": 18
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 4,
-          "overseas": 0,
-          "other": 0,
-          "total": 4
         }
       }
     },
@@ -20428,11 +20113,11 @@
           "total": 1182
         },
         "2026-11": {
-          "ec": 23,
-          "tob": 6,
+          "ec": 22,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 26
         }
       }
     },
@@ -20512,11 +20197,11 @@
           "total": 153
         },
         "2026-11": {
-          "ec": 6,
-          "tob": 12,
+          "ec": 1,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 18
+          "total": 1
         }
       }
     },
@@ -20587,13 +20272,6 @@
           "overseas": 0,
           "other": 0,
           "total": 22
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -20674,10 +20352,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 7,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 7
+          "total": 5
         }
       }
     },
@@ -20757,11 +20435,11 @@
           "total": 1784
         },
         "2026-11": {
-          "ec": 7,
-          "tob": 11,
+          "ec": 2,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 18
+          "total": 2
         }
       }
     },
@@ -20841,11 +20519,11 @@
           "total": 1107
         },
         "2026-11": {
-          "ec": 7,
-          "tob": 6,
+          "ec": 2,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 13
+          "total": 2
         }
       }
     },
@@ -20925,11 +20603,11 @@
           "total": 35
         },
         "2026-11": {
-          "ec": 18,
+          "ec": 6,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 18
+          "total": 6
         }
       }
     },
@@ -21093,11 +20771,11 @@
           "total": 862
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 2
         }
       }
     },
@@ -21177,11 +20855,11 @@
           "total": 557
         },
         "2026-11": {
-          "ec": 65,
-          "tob": 4,
+          "ec": 26,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 69
+          "total": 28
         }
       }
     },
@@ -21261,11 +20939,11 @@
           "total": 123
         },
         "2026-11": {
-          "ec": 7,
+          "ec": 4,
           "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 8
         }
       }
     },
@@ -21345,11 +21023,11 @@
           "total": 30
         },
         "2026-11": {
-          "ec": 3,
+          "ec": 2,
           "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 7
+          "total": 6
         }
       }
     },
@@ -21429,11 +21107,11 @@
           "total": 1269
         },
         "2026-11": {
-          "ec": 31,
-          "tob": 2,
+          "ec": 12,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 33
+          "total": 12
         }
       }
     },
@@ -21513,11 +21191,11 @@
           "total": 77
         },
         "2026-11": {
-          "ec": 24,
-          "tob": 224,
+          "ec": 4,
+          "tob": 12,
           "overseas": 0,
           "other": 0,
-          "total": 248
+          "total": 16
         }
       }
     },
@@ -21597,11 +21275,11 @@
           "total": 148
         },
         "2026-11": {
-          "ec": 95,
-          "tob": 248,
+          "ec": 34,
+          "tob": 18,
           "overseas": 0,
           "other": 0,
-          "total": 343
+          "total": 52
         }
       }
     },
@@ -21681,11 +21359,11 @@
           "total": 448
         },
         "2026-11": {
-          "ec": 22,
-          "tob": 319,
-          "overseas": 3,
+          "ec": 6,
+          "tob": 119,
+          "overseas": 2,
           "other": 0,
-          "total": 344
+          "total": 127
         }
       }
     },
@@ -21765,11 +21443,11 @@
           "total": 532
         },
         "2026-11": {
-          "ec": 47,
-          "tob": 419,
+          "ec": 11,
+          "tob": 135,
           "overseas": 1,
           "other": 0,
-          "total": 467
+          "total": 147
         }
       }
     },
@@ -21849,11 +21527,11 @@
           "total": 328
         },
         "2026-11": {
-          "ec": 35,
-          "tob": 352,
+          "ec": 7,
+          "tob": 123,
           "overseas": 2,
-          "other": 1,
-          "total": 390
+          "other": 0,
+          "total": 132
         }
       }
     },
@@ -21934,10 +21612,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 65,
+          "tob": 37,
           "overseas": 0,
           "other": 0,
-          "total": 65
+          "total": 37
         }
       }
     },
@@ -22018,10 +21696,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 32,
+          "tob": 15,
           "overseas": 0,
           "other": 0,
-          "total": 32
+          "total": 15
         }
       }
     },
@@ -22102,10 +21780,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 25,
+          "tob": 17,
           "overseas": 0,
           "other": 0,
-          "total": 25
+          "total": 17
         }
       }
     },
@@ -22186,10 +21864,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 48,
+          "tob": 36,
           "overseas": 0,
           "other": 0,
-          "total": 48
+          "total": 36
         }
       }
     },
@@ -22270,10 +21948,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 37,
+          "tob": 34,
           "overseas": 0,
           "other": 0,
-          "total": 37
+          "total": 34
         }
       }
     },
@@ -22354,10 +22032,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 35,
+          "tob": 26,
           "overseas": 0,
           "other": 0,
-          "total": 35
+          "total": 26
         }
       }
     },
@@ -22438,10 +22116,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 25,
+          "tob": 18,
           "overseas": 0,
           "other": 0,
-          "total": 25
+          "total": 18
         }
       }
     },
@@ -22522,10 +22200,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 25,
+          "tob": 15,
           "overseas": 0,
           "other": 0,
-          "total": 25
+          "total": 15
         }
       }
     },
@@ -22605,11 +22283,11 @@
           "total": 3013
         },
         "2026-11": {
-          "ec": 60,
-          "tob": 1137,
+          "ec": 21,
+          "tob": 472,
           "overseas": 0,
-          "other": 6,
-          "total": 1203
+          "other": 0,
+          "total": 493
         }
       }
     },
@@ -22689,11 +22367,11 @@
           "total": 1560
         },
         "2026-11": {
-          "ec": 56,
-          "tob": 2089,
+          "ec": 13,
+          "tob": 460,
           "overseas": 0,
-          "other": 8,
-          "total": 2153
+          "other": 0,
+          "total": 473
         }
       }
     },
@@ -22773,11 +22451,11 @@
           "total": 1726
         },
         "2026-11": {
-          "ec": 38,
-          "tob": 1753,
+          "ec": 15,
+          "tob": 1197,
           "overseas": 0,
-          "other": 6,
-          "total": 1797
+          "other": 0,
+          "total": 1212
         }
       }
     },
@@ -22857,11 +22535,11 @@
           "total": 2004
         },
         "2026-11": {
-          "ec": 102,
-          "tob": 1515,
+          "ec": 29,
+          "tob": 1222,
           "overseas": 0,
-          "other": 6,
-          "total": 1623
+          "other": 0,
+          "total": 1251
         }
       }
     },
@@ -22941,11 +22619,11 @@
           "total": 869
         },
         "2026-11": {
-          "ec": 24,
-          "tob": 1095,
+          "ec": 10,
+          "tob": 157,
           "overseas": 0,
-          "other": 5,
-          "total": 1124
+          "other": 0,
+          "total": 167
         }
       }
     },
@@ -23025,11 +22703,11 @@
           "total": 210
         },
         "2026-11": {
-          "ec": 88,
-          "tob": 93,
+          "ec": 56,
+          "tob": 32,
           "overseas": 0,
           "other": 0,
-          "total": 181
+          "total": 88
         }
       }
     },
@@ -23109,11 +22787,11 @@
           "total": 5292
         },
         "2026-11": {
-          "ec": 1719,
-          "tob": 3036,
+          "ec": 551,
+          "tob": 1512,
           "overseas": 0,
-          "other": 7,
-          "total": 4762
+          "other": 2,
+          "total": 2065
         }
       }
     },
@@ -23193,11 +22871,11 @@
           "total": 6497
         },
         "2026-11": {
-          "ec": 1480,
-          "tob": 2469,
+          "ec": 568,
+          "tob": 1209,
           "overseas": 0,
-          "other": 7,
-          "total": 3956
+          "other": 2,
+          "total": 1779
         }
       }
     },
@@ -23277,11 +22955,11 @@
           "total": 3561
         },
         "2026-11": {
-          "ec": 1968,
-          "tob": 1083,
+          "ec": 240,
+          "tob": 392,
           "overseas": 0,
-          "other": 7,
-          "total": 3058
+          "other": 2,
+          "total": 634
         }
       }
     },
@@ -23361,11 +23039,11 @@
           "total": 1404
         },
         "2026-11": {
-          "ec": 1252,
-          "tob": 666,
+          "ec": 382,
+          "tob": 236,
           "overseas": 0,
-          "other": 7,
-          "total": 1925
+          "other": 2,
+          "total": 620
         }
       }
     },
@@ -23487,11 +23165,11 @@
           "total": 610
         },
         "2026-11": {
-          "ec": 211,
-          "tob": 196,
+          "ec": 94,
+          "tob": 59,
           "overseas": 0,
-          "other": 51,
-          "total": 458
+          "other": 50,
+          "total": 203
         }
       }
     },
@@ -23571,11 +23249,11 @@
           "total": 222
         },
         "2026-11": {
-          "ec": 20,
-          "tob": 65,
+          "ec": 9,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 85
+          "total": 12
         }
       }
     },
@@ -23655,11 +23333,11 @@
           "total": 20
         },
         "2026-11": {
-          "ec": 2,
-          "tob": 67,
+          "ec": 0,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 69
+          "total": 3
         }
       }
     },
@@ -23739,11 +23417,11 @@
           "total": 155
         },
         "2026-11": {
-          "ec": 8,
-          "tob": 275,
+          "ec": 2,
+          "tob": 130,
           "overseas": 0,
           "other": 50,
-          "total": 333
+          "total": 182
         }
       }
     },
@@ -23823,11 +23501,11 @@
           "total": 305
         },
         "2026-11": {
-          "ec": 24,
-          "tob": 178,
+          "ec": 7,
+          "tob": 50,
           "overseas": 0,
           "other": 0,
-          "total": 202
+          "total": 57
         }
       }
     },
@@ -23908,10 +23586,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 101,
+          "tob": 29,
           "overseas": 0,
           "other": 0,
-          "total": 101
+          "total": 29
         }
       }
     },
@@ -23992,10 +23670,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 179,
+          "tob": 12,
           "overseas": 0,
           "other": 0,
-          "total": 179
+          "total": 12
         }
       }
     },
@@ -24076,10 +23754,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 10,
+          "tob": 6,
           "overseas": 0,
           "other": 0,
-          "total": 10
+          "total": 6
         }
       }
     },
@@ -24243,11 +23921,11 @@
           "total": 480
         },
         "2026-11": {
-          "ec": 296,
-          "tob": 56,
+          "ec": 38,
+          "tob": 14,
           "overseas": 0,
           "other": 0,
-          "total": 352
+          "total": 52
         }
       }
     },
@@ -24327,11 +24005,11 @@
           "total": 472
         },
         "2026-11": {
-          "ec": 322,
-          "tob": 181,
+          "ec": 40,
+          "tob": 86,
           "overseas": 0,
           "other": 0,
-          "total": 503
+          "total": 126
         }
       }
     },
@@ -24411,11 +24089,11 @@
           "total": 497
         },
         "2026-11": {
-          "ec": 237,
-          "tob": 75,
+          "ec": 34,
+          "tob": 23,
           "overseas": 0,
           "other": 0,
-          "total": 312
+          "total": 57
         }
       }
     },
@@ -24495,11 +24173,11 @@
           "total": 555
         },
         "2026-11": {
-          "ec": 351,
-          "tob": 138,
+          "ec": 64,
+          "tob": 31,
           "overseas": 0,
           "other": 0,
-          "total": 489
+          "total": 95
         }
       }
     },
@@ -24640,13 +24318,6 @@
           "overseas": 0,
           "other": 0,
           "total": 298
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 7,
-          "overseas": 0,
-          "other": 0,
-          "total": 7
         }
       }
     },
@@ -24766,13 +24437,6 @@
           "overseas": 0,
           "other": 0,
           "total": 3348
-        },
-        "2026-11": {
-          "ec": 1,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -25013,11 +24677,11 @@
           "total": 155
         },
         "2026-11": {
-          "ec": 117,
-          "tob": 109,
+          "ec": 27,
+          "tob": 35,
           "overseas": 0,
-          "other": 6,
-          "total": 232
+          "other": 1,
+          "total": 63
         }
       }
     },
@@ -25097,11 +24761,11 @@
           "total": 812
         },
         "2026-11": {
-          "ec": 554,
-          "tob": 259,
-          "overseas": 1,
-          "other": 6,
-          "total": 820
+          "ec": 154,
+          "tob": 102,
+          "overseas": 0,
+          "other": 1,
+          "total": 257
         }
       }
     },
@@ -25181,11 +24845,11 @@
           "total": 1016
         },
         "2026-11": {
-          "ec": 729,
-          "tob": 193,
-          "overseas": 1,
-          "other": 6,
-          "total": 929
+          "ec": 269,
+          "tob": 61,
+          "overseas": 0,
+          "other": 1,
+          "total": 331
         }
       }
     },
@@ -25265,11 +24929,11 @@
           "total": 2525
         },
         "2026-11": {
-          "ec": 1767,
-          "tob": 1281,
-          "overseas": 1,
-          "other": 21,
-          "total": 3070
+          "ec": 756,
+          "tob": 327,
+          "overseas": 0,
+          "other": 14,
+          "total": 1097
         }
       }
     },
@@ -25349,11 +25013,11 @@
           "total": 598
         },
         "2026-11": {
-          "ec": 145,
-          "tob": 5,
+          "ec": 17,
+          "tob": 1,
           "overseas": 0,
-          "other": 1,
-          "total": 151
+          "other": 0,
+          "total": 18
         }
       }
     },
@@ -25433,11 +25097,11 @@
           "total": 141
         },
         "2026-11": {
-          "ec": 332,
+          "ec": 63,
           "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 336
+          "total": 67
         }
       }
     },
@@ -25517,11 +25181,11 @@
           "total": 264
         },
         "2026-11": {
-          "ec": 210,
+          "ec": 70,
           "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 215
+          "total": 75
         }
       }
     },
@@ -25601,11 +25265,11 @@
           "total": 266
         },
         "2026-11": {
-          "ec": 129,
+          "ec": 68,
           "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 131
+          "total": 70
         }
       }
     },
@@ -25685,11 +25349,11 @@
           "total": 150
         },
         "2026-11": {
-          "ec": 24,
+          "ec": 15,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 24
+          "total": 15
         }
       }
     },
@@ -25769,11 +25433,11 @@
           "total": 159
         },
         "2026-11": {
-          "ec": 159,
+          "ec": 9,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 159
+          "total": 9
         }
       }
     },
@@ -25853,11 +25517,11 @@
           "total": 146
         },
         "2026-11": {
-          "ec": 21,
+          "ec": 9,
           "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 22
+          "other": 0,
+          "total": 9
         }
       }
     },
@@ -25937,11 +25601,11 @@
           "total": 156
         },
         "2026-11": {
-          "ec": 18,
+          "ec": 4,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 18
+          "total": 4
         }
       }
     },
@@ -26105,11 +25769,11 @@
           "total": 2339
         },
         "2026-11": {
-          "ec": 149,
-          "tob": 716,
+          "ec": 69,
+          "tob": 489,
           "overseas": 0,
-          "other": 3,
-          "total": 868
+          "other": 0,
+          "total": 558
         }
       }
     },
@@ -26441,11 +26105,11 @@
           "total": 155
         },
         "2026-11": {
-          "ec": 18,
-          "tob": 5,
+          "ec": 4,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 23
+          "total": 7
         }
       }
     },
@@ -26518,11 +26182,11 @@
           "total": 199
         },
         "2026-11": {
-          "ec": 7,
-          "tob": 13,
+          "ec": 2,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 20
+          "total": 2
         }
       }
     },
@@ -26602,11 +26266,11 @@
           "total": 1959
         },
         "2026-11": {
-          "ec": 211,
-          "tob": 1785,
+          "ec": 34,
+          "tob": 1068,
           "overseas": 2,
           "other": 50,
-          "total": 2048
+          "total": 1154
         }
       }
     },
@@ -26686,11 +26350,11 @@
           "total": 3262
         },
         "2026-11": {
-          "ec": 169,
-          "tob": 2473,
+          "ec": 19,
+          "tob": 1659,
           "overseas": 3,
           "other": 50,
-          "total": 2695
+          "total": 1731
         }
       }
     },
@@ -26763,11 +26427,11 @@
           "total": 417
         },
         "2026-11": {
-          "ec": 304,
-          "tob": 311,
+          "ec": 81,
+          "tob": 270,
           "overseas": 0,
-          "other": 5,
-          "total": 620
+          "other": 1,
+          "total": 352
         }
       }
     },
@@ -26840,11 +26504,11 @@
           "total": 485
         },
         "2026-11": {
-          "ec": 504,
-          "tob": 426,
+          "ec": 159,
+          "tob": 318,
           "overseas": 0,
-          "other": 5,
-          "total": 935
+          "other": 1,
+          "total": 478
         }
       }
     },
@@ -26917,11 +26581,11 @@
           "total": 290
         },
         "2026-11": {
-          "ec": 237,
-          "tob": 350,
+          "ec": 38,
+          "tob": 305,
           "overseas": 0,
-          "other": 5,
-          "total": 592
+          "other": 1,
+          "total": 344
         }
       }
     },
@@ -26994,11 +26658,11 @@
           "total": 425
         },
         "2026-11": {
-          "ec": 482,
-          "tob": 458,
+          "ec": 128,
+          "tob": 335,
           "overseas": 1,
-          "other": 5,
-          "total": 946
+          "other": 1,
+          "total": 465
         }
       }
     },
@@ -27071,11 +26735,11 @@
           "total": 428
         },
         "2026-11": {
-          "ec": 1059,
-          "tob": 554,
+          "ec": 288,
+          "tob": 361,
           "overseas": 1,
-          "other": 5,
-          "total": 1619
+          "other": 1,
+          "total": 651
         }
       }
     },
@@ -27148,11 +26812,11 @@
           "total": 415
         },
         "2026-11": {
-          "ec": 608,
-          "tob": 431,
+          "ec": 264,
+          "tob": 313,
           "overseas": 0,
-          "other": 5,
-          "total": 1044
+          "other": 1,
+          "total": 578
         }
       }
     },
@@ -27302,11 +26966,11 @@
           "total": 7
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 3,
           "tob": 50,
           "overseas": 0,
           "other": 0,
-          "total": 55
+          "total": 53
         }
       }
     },
@@ -27379,11 +27043,11 @@
           "total": 5
         },
         "2026-11": {
-          "ec": 1,
-          "tob": 40,
+          "ec": 0,
+          "tob": 20,
           "overseas": 0,
           "other": 0,
-          "total": 41
+          "total": 20
         }
       }
     },
@@ -27456,11 +27120,11 @@
           "total": 5
         },
         "2026-11": {
-          "ec": 6,
+          "ec": 5,
           "tob": 50,
           "overseas": 0,
-          "other": 1,
-          "total": 57
+          "other": 0,
+          "total": 55
         }
       }
     },
@@ -27533,11 +27197,11 @@
           "total": 15
         },
         "2026-11": {
-          "ec": 10,
+          "ec": 6,
           "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 15
+          "total": 11
         }
       }
     },
@@ -27707,11 +27371,11 @@
           "total": 2243
         },
         "2026-11": {
-          "ec": 384,
-          "tob": 262,
+          "ec": 34,
+          "tob": 72,
           "overseas": 0,
-          "other": 16,
-          "total": 662
+          "other": 1,
+          "total": 107
         }
       }
     },
@@ -27763,11 +27427,11 @@
           "total": 1652
         },
         "2026-11": {
-          "ec": 264,
-          "tob": 301,
+          "ec": 126,
+          "tob": 163,
           "overseas": 0,
-          "other": 18,
-          "total": 583
+          "other": 1,
+          "total": 290
         }
       }
     },
@@ -27819,11 +27483,11 @@
           "total": 1360
         },
         "2026-11": {
-          "ec": 234,
-          "tob": 240,
+          "ec": 96,
+          "tob": 100,
           "overseas": 0,
-          "other": 16,
-          "total": 490
+          "other": 1,
+          "total": 197
         }
       }
     },
@@ -27876,10 +27540,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 625,
+          "tob": 169,
           "overseas": 0,
-          "other": 16,
-          "total": 641
+          "other": 1,
+          "total": 170
         }
       }
     },
@@ -27931,11 +27595,11 @@
           "total": 1707
         },
         "2026-11": {
-          "ec": 52,
-          "tob": 859,
+          "ec": 50,
+          "tob": 206,
           "overseas": 0,
-          "other": 16,
-          "total": 927
+          "other": 1,
+          "total": 257
         }
       }
     },
@@ -27987,11 +27651,11 @@
           "total": 1541
         },
         "2026-11": {
-          "ec": 40,
-          "tob": 844,
+          "ec": 35,
+          "tob": 235,
           "overseas": 0,
-          "other": 21,
-          "total": 905
+          "other": 1,
+          "total": 271
         }
       }
     },
@@ -28043,11 +27707,11 @@
           "total": 2069
         },
         "2026-11": {
-          "ec": 239,
-          "tob": 324,
+          "ec": 78,
+          "tob": 166,
           "overseas": 0,
-          "other": 7,
-          "total": 570
+          "other": 2,
+          "total": 246
         }
       }
     },
@@ -28099,11 +27763,11 @@
           "total": 2004
         },
         "2026-11": {
-          "ec": 389,
-          "tob": 519,
+          "ec": 170,
+          "tob": 247,
           "overseas": 0,
-          "other": 8,
-          "total": 916
+          "other": 2,
+          "total": 419
         }
       }
     },
@@ -28141,11 +27805,11 @@
           "total": 42
         },
         "2026-11": {
-          "ec": 140,
-          "tob": 2,
+          "ec": 71,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 142
+          "total": 72
         }
       }
     },
@@ -28183,11 +27847,11 @@
           "total": 83
         },
         "2026-11": {
-          "ec": 188,
-          "tob": 2,
+          "ec": 123,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 190
+          "total": 124
         }
       }
     },
@@ -28225,11 +27889,11 @@
           "total": 44
         },
         "2026-11": {
-          "ec": 136,
-          "tob": 2,
+          "ec": 91,
+          "tob": 1,
           "overseas": 0,
-          "other": 1,
-          "total": 139
+          "other": 0,
+          "total": 92
         }
       }
     },
@@ -28281,11 +27945,11 @@
           "total": 1937
         },
         "2026-11": {
-          "ec": 51,
-          "tob": 1332,
+          "ec": 9,
+          "tob": 357,
           "overseas": 0,
           "other": 10,
-          "total": 1393
+          "total": 376
         }
       }
     },
@@ -28337,11 +28001,11 @@
           "total": 2435
         },
         "2026-11": {
-          "ec": 50,
-          "tob": 976,
+          "ec": 13,
+          "tob": 503,
           "overseas": 0,
-          "other": 11,
-          "total": 1037
+          "other": 10,
+          "total": 526
         }
       }
     },
@@ -28393,11 +28057,11 @@
           "total": 1394
         },
         "2026-11": {
-          "ec": 14,
-          "tob": 286,
+          "ec": 9,
+          "tob": 129,
           "overseas": 0,
           "other": 10,
-          "total": 310
+          "total": 148
         }
       }
     },
@@ -28449,11 +28113,11 @@
           "total": 1874
         },
         "2026-11": {
-          "ec": 87,
-          "tob": 415,
+          "ec": 11,
+          "tob": 193,
           "overseas": 0,
-          "other": 1,
-          "total": 503
+          "other": 0,
+          "total": 204
         }
       }
     },
@@ -28505,11 +28169,11 @@
           "total": 546
         },
         "2026-11": {
-          "ec": 88,
-          "tob": 952,
+          "ec": 43,
+          "tob": 140,
           "overseas": 0,
-          "other": 8,
-          "total": 1048
+          "other": 1,
+          "total": 184
         }
       }
     },
@@ -28547,11 +28211,11 @@
           "total": 4189
         },
         "2026-11": {
-          "ec": 130,
-          "tob": 349,
+          "ec": 61,
+          "tob": 144,
           "overseas": 0,
-          "other": 2,
-          "total": 481
+          "other": 1,
+          "total": 206
         }
       }
     },
@@ -28589,11 +28253,11 @@
           "total": 5240
         },
         "2026-11": {
-          "ec": 153,
-          "tob": 574,
+          "ec": 80,
+          "tob": 237,
           "overseas": 0,
-          "other": 2,
-          "total": 729
+          "other": 1,
+          "total": 318
         }
       }
     },
@@ -28631,11 +28295,11 @@
           "total": 1222
         },
         "2026-11": {
-          "ec": 46,
-          "tob": 339,
+          "ec": 32,
+          "tob": 83,
           "overseas": 0,
-          "other": 3,
-          "total": 388
+          "other": 2,
+          "total": 117
         }
       }
     },
@@ -28673,11 +28337,11 @@
           "total": 2377
         },
         "2026-11": {
-          "ec": 50,
-          "tob": 687,
+          "ec": 19,
+          "tob": 282,
           "overseas": 0,
           "other": 2,
-          "total": 739
+          "total": 303
         }
       }
     },
@@ -28715,11 +28379,11 @@
           "total": 3883
         },
         "2026-11": {
-          "ec": 2735,
-          "tob": 1951,
+          "ec": 817,
+          "tob": 775,
           "overseas": 0,
-          "other": 21,
-          "total": 4707
+          "other": 14,
+          "total": 1606
         }
       }
     },
@@ -28757,11 +28421,11 @@
           "total": 3445
         },
         "2026-11": {
-          "ec": 1108,
-          "tob": 1960,
+          "ec": 388,
+          "tob": 742,
           "overseas": 0,
-          "other": 21,
-          "total": 3089
+          "other": 14,
+          "total": 1144
         }
       }
     },
@@ -28799,11 +28463,11 @@
           "total": 2494
         },
         "2026-11": {
-          "ec": 1833,
-          "tob": 1099,
+          "ec": 712,
+          "tob": 329,
           "overseas": 0,
-          "other": 21,
-          "total": 2953
+          "other": 14,
+          "total": 1055
         }
       }
     },
@@ -28905,10 +28569,10 @@
         },
         "2026-11": {
           "ec": 5,
-          "tob": 92,
+          "tob": 31,
           "overseas": 0,
-          "other": 5,
-          "total": 102
+          "other": 0,
+          "total": 36
         }
       }
     },
@@ -28946,11 +28610,11 @@
           "total": 288
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 103,
+          "ec": 1,
+          "tob": 42,
           "overseas": 0,
-          "other": 5,
-          "total": 111
+          "other": 0,
+          "total": 43
         }
       }
     },
@@ -28989,10 +28653,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 54,
+          "tob": 3,
           "overseas": 0,
-          "other": 5,
-          "total": 59
+          "other": 0,
+          "total": 3
         }
       }
     },
@@ -29030,11 +28694,11 @@
           "total": 258
         },
         "2026-11": {
-          "ec": 2,
-          "tob": 54,
+          "ec": 1,
+          "tob": 3,
           "overseas": 0,
-          "other": 5,
-          "total": 61
+          "other": 0,
+          "total": 4
         }
       }
     },
@@ -29065,11 +28729,11 @@
           "total": 122
         },
         "2026-11": {
-          "ec": 12,
-          "tob": 41,
+          "ec": 3,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 53
+          "total": 4
         }
       }
     },
@@ -29100,11 +28764,11 @@
           "total": 3838
         },
         "2026-11": {
-          "ec": 486,
-          "tob": 250,
+          "ec": 202,
+          "tob": 144,
           "overseas": 0,
-          "other": 15,
-          "total": 751
+          "other": 1,
+          "total": 347
         }
       }
     },
@@ -29135,11 +28799,11 @@
           "total": 4391
         },
         "2026-11": {
-          "ec": 678,
-          "tob": 251,
+          "ec": 186,
+          "tob": 109,
           "overseas": 0,
-          "other": 16,
-          "total": 945
+          "other": 1,
+          "total": 296
         }
       }
     },
@@ -29170,11 +28834,11 @@
           "total": 3532
         },
         "2026-11": {
-          "ec": 236,
-          "tob": 176,
+          "ec": 94,
+          "tob": 74,
           "overseas": 0,
-          "other": 18,
-          "total": 430
+          "other": 1,
+          "total": 169
         }
       }
     },
@@ -29205,11 +28869,11 @@
           "total": 3583
         },
         "2026-11": {
-          "ec": 147,
-          "tob": 223,
+          "ec": 47,
+          "tob": 123,
           "overseas": 0,
-          "other": 15,
-          "total": 385
+          "other": 1,
+          "total": 171
         }
       }
     },
@@ -29240,11 +28904,11 @@
           "total": 3561
         },
         "2026-11": {
-          "ec": 191,
-          "tob": 172,
+          "ec": 39,
+          "tob": 79,
           "overseas": 0,
-          "other": 19,
-          "total": 382
+          "other": 1,
+          "total": 119
         }
       }
     },
@@ -29275,11 +28939,11 @@
           "total": 4016
         },
         "2026-11": {
-          "ec": 557,
-          "tob": 398,
+          "ec": 233,
+          "tob": 228,
           "overseas": 0,
-          "other": 15,
-          "total": 970
+          "other": 1,
+          "total": 462
         }
       }
     },
@@ -29310,11 +28974,11 @@
           "total": 3576
         },
         "2026-11": {
-          "ec": 224,
-          "tob": 296,
+          "ec": 137,
+          "tob": 200,
           "overseas": 0,
-          "other": 15,
-          "total": 535
+          "other": 1,
+          "total": 338
         }
       }
     },
@@ -29345,11 +29009,11 @@
           "total": 3972
         },
         "2026-11": {
-          "ec": 349,
-          "tob": 330,
+          "ec": 158,
+          "tob": 200,
           "overseas": 0,
-          "other": 16,
-          "total": 695
+          "other": 1,
+          "total": 359
         }
       }
     },
@@ -29380,11 +29044,11 @@
           "total": 3282
         },
         "2026-11": {
-          "ec": 121,
-          "tob": 229,
+          "ec": 46,
+          "tob": 170,
           "overseas": 0,
-          "other": 18,
-          "total": 368
+          "other": 1,
+          "total": 217
         }
       }
     },
@@ -29415,11 +29079,11 @@
           "total": 3020
         },
         "2026-11": {
-          "ec": 38,
-          "tob": 461,
+          "ec": 14,
+          "tob": 170,
           "overseas": 0,
-          "other": 10,
-          "total": 509
+          "other": 0,
+          "total": 184
         }
       }
     },
@@ -29450,11 +29114,11 @@
           "total": 2599
         },
         "2026-11": {
-          "ec": 8,
-          "tob": 344,
+          "ec": 3,
+          "tob": 143,
           "overseas": 0,
-          "other": 10,
-          "total": 362
+          "other": 0,
+          "total": 146
         }
       }
     },
@@ -29485,11 +29149,11 @@
           "total": 3418
         },
         "2026-11": {
-          "ec": 54,
-          "tob": 488,
+          "ec": 12,
+          "tob": 142,
           "overseas": 0,
-          "other": 10,
-          "total": 552
+          "other": 0,
+          "total": 154
         }
       }
     },
@@ -29520,11 +29184,11 @@
           "total": 2638
         },
         "2026-11": {
-          "ec": 29,
-          "tob": 300,
+          "ec": 9,
+          "tob": 97,
           "overseas": 0,
-          "other": 10,
-          "total": 339
+          "other": 0,
+          "total": 106
         }
       }
     },
@@ -29555,11 +29219,11 @@
           "total": 3551
         },
         "2026-11": {
-          "ec": 72,
-          "tob": 304,
+          "ec": 27,
+          "tob": 148,
           "overseas": 0,
-          "other": 6,
-          "total": 382
+          "other": 0,
+          "total": 175
         }
       }
     },
@@ -29590,11 +29254,11 @@
           "total": 2531
         },
         "2026-11": {
-          "ec": 60,
-          "tob": 59,
+          "ec": 37,
+          "tob": 37,
           "overseas": 0,
-          "other": 16,
-          "total": 135
+          "other": 1,
+          "total": 75
         }
       }
     },
@@ -29618,11 +29282,11 @@
           "total": 5216
         },
         "2026-11": {
-          "ec": 2255,
-          "tob": 3320,
+          "ec": 593,
+          "tob": 1507,
           "overseas": 0,
-          "other": 43,
-          "total": 5618
+          "other": 28,
+          "total": 2128
         }
       }
     },
@@ -29646,11 +29310,11 @@
           "total": 3455
         },
         "2026-11": {
-          "ec": 1038,
-          "tob": 2431,
+          "ec": 96,
+          "tob": 1099,
           "overseas": 0,
-          "other": 44,
-          "total": 3513
+          "other": 28,
+          "total": 1223
         }
       }
     },
@@ -29674,11 +29338,11 @@
           "total": 4928
         },
         "2026-11": {
-          "ec": 2528,
-          "tob": 2970,
+          "ec": 520,
+          "tob": 1335,
           "overseas": 0,
-          "other": 43,
-          "total": 5541
+          "other": 28,
+          "total": 1883
         }
       }
     },
@@ -29961,11 +29625,11 @@
           "total": 3928
         },
         "2026-11": {
-          "ec": 71,
-          "tob": 247,
+          "ec": 14,
+          "tob": 145,
           "overseas": 0,
           "other": 0,
-          "total": 318
+          "total": 159
         }
       }
     },
@@ -30045,11 +29709,11 @@
           "total": 5
         },
         "2026-11": {
-          "ec": 17,
-          "tob": 8,
+          "ec": 0,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 25
+          "total": 5
         }
       }
     },
@@ -30129,11 +29793,11 @@
           "total": 3895
         },
         "2026-11": {
-          "ec": 53,
-          "tob": 456,
+          "ec": 27,
+          "tob": 173,
           "overseas": 0,
           "other": 1,
-          "total": 510
+          "total": 201
         }
       }
     },
@@ -30213,11 +29877,11 @@
           "total": 213
         },
         "2026-11": {
-          "ec": 81,
-          "tob": 69,
+          "ec": 34,
+          "tob": 46,
           "overseas": 0,
           "other": 0,
-          "total": 150
+          "total": 80
         }
       }
     },
@@ -30297,11 +29961,11 @@
           "total": 4672
         },
         "2026-11": {
-          "ec": 235,
-          "tob": 601,
+          "ec": 121,
+          "tob": 215,
           "overseas": 0,
           "other": 0,
-          "total": 836
+          "total": 336
         }
       }
     },
@@ -30381,11 +30045,11 @@
           "total": 234
         },
         "2026-11": {
-          "ec": 77,
-          "tob": 66,
+          "ec": 48,
+          "tob": 42,
           "overseas": 0,
           "other": 0,
-          "total": 143
+          "total": 90
         }
       }
     },
@@ -30465,11 +30129,11 @@
           "total": 2133
         },
         "2026-11": {
-          "ec": 28,
-          "tob": 496,
+          "ec": 6,
+          "tob": 89,
           "overseas": 0,
           "other": 1,
-          "total": 525
+          "total": 96
         }
       }
     },
@@ -30549,11 +30213,11 @@
           "total": 2010
         },
         "2026-11": {
-          "ec": 44,
-          "tob": 471,
+          "ec": 16,
+          "tob": 96,
           "overseas": 0,
-          "other": 2,
-          "total": 517
+          "other": 1,
+          "total": 113
         }
       }
     },
@@ -30633,11 +30297,11 @@
           "total": 48
         },
         "2026-11": {
-          "ec": 67,
-          "tob": 13,
+          "ec": 32,
+          "tob": 10,
           "overseas": 0,
           "other": 1,
-          "total": 81
+          "total": 43
         }
       }
     },
@@ -30717,11 +30381,11 @@
           "total": 2051
         },
         "2026-11": {
-          "ec": 15,
-          "tob": 447,
+          "ec": 3,
+          "tob": 94,
           "overseas": 0,
           "other": 1,
-          "total": 463
+          "total": 98
         }
       }
     },
@@ -30766,11 +30430,11 @@
           "total": 514
         },
         "2026-11": {
-          "ec": 54,
-          "tob": 212,
+          "ec": 29,
+          "tob": 40,
           "overseas": 0,
           "other": 1,
-          "total": 267
+          "total": 70
         }
       }
     },
@@ -30815,11 +30479,11 @@
           "total": 642
         },
         "2026-11": {
-          "ec": 49,
-          "tob": 233,
+          "ec": 35,
+          "tob": 36,
           "overseas": 0,
           "other": 1,
-          "total": 283
+          "total": 72
         }
       }
     },
@@ -30864,11 +30528,11 @@
           "total": 731
         },
         "2026-11": {
-          "ec": 54,
-          "tob": 337,
+          "ec": 23,
+          "tob": 111,
           "overseas": 0,
           "other": 1,
-          "total": 392
+          "total": 135
         }
       }
     },
@@ -30913,11 +30577,11 @@
           "total": 115
         },
         "2026-11": {
-          "ec": 17,
-          "tob": 87,
+          "ec": 7,
+          "tob": 31,
           "overseas": 0,
           "other": 1,
-          "total": 105
+          "total": 39
         }
       }
     },
@@ -30962,11 +30626,11 @@
           "total": 99
         },
         "2026-11": {
-          "ec": 9,
-          "tob": 59,
+          "ec": 4,
+          "tob": 17,
           "overseas": 0,
           "other": 1,
-          "total": 69
+          "total": 22
         }
       }
     },
@@ -31011,11 +30675,11 @@
           "total": 103
         },
         "2026-11": {
-          "ec": 4,
-          "tob": 51,
+          "ec": 0,
+          "tob": 6,
           "overseas": 0,
           "other": 1,
-          "total": 56
+          "total": 7
         }
       }
     },
@@ -31107,13 +30771,6 @@
           "overseas": 0,
           "other": 0,
           "total": 994
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 29,
-          "overseas": 0,
-          "other": 0,
-          "total": 29
         }
       }
     },
@@ -31197,13 +30854,6 @@
           "overseas": 0,
           "other": 0,
           "total": 2
-        },
-        "2026-11": {
-          "ec": 5,
-          "tob": 61,
-          "overseas": 0,
-          "other": 0,
-          "total": 66
         }
       }
     },
@@ -31408,11 +31058,11 @@
           "total": 9
         },
         "2026-11": {
-          "ec": 17,
-          "tob": 319,
+          "ec": 3,
+          "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 337
+          "other": 0,
+          "total": 3
         }
       }
     },
@@ -31492,11 +31142,11 @@
           "total": 132
         },
         "2026-11": {
-          "ec": 119,
-          "tob": 6565,
+          "ec": 115,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 6684
+          "total": 115
         }
       }
     },
@@ -31560,13 +31210,6 @@
           "overseas": 0,
           "other": 0,
           "total": 23
-        },
-        "2026-11": {
-          "ec": 5,
-          "tob": 42,
-          "overseas": 0,
-          "other": 2,
-          "total": 49
         }
       }
     },
@@ -31644,13 +31287,6 @@
           "overseas": 0,
           "other": 0,
           "total": 27
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 4,
-          "overseas": 0,
-          "other": 0,
-          "total": 4
         }
       }
     },
@@ -31667,11 +31303,11 @@
           "total": 2
         },
         "2026-11": {
-          "ec": 3,
+          "ec": 1,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 3
+          "total": 1
         }
       }
     },
@@ -31751,11 +31387,11 @@
           "total": 2513
         },
         "2026-11": {
-          "ec": 25,
-          "tob": 1772,
+          "ec": 8,
+          "tob": 1767,
           "overseas": 0,
-          "other": 4,
-          "total": 1801
+          "other": 0,
+          "total": 1775
         }
       }
     },
@@ -31833,13 +31469,6 @@
           "overseas": 0,
           "other": 0,
           "total": 5
-        },
-        "2026-11": {
-          "ec": 4,
-          "tob": 0,
-          "overseas": 0,
-          "other": 2,
-          "total": 6
         }
       }
     },
@@ -31919,11 +31548,11 @@
           "total": 2819
         },
         "2026-11": {
-          "ec": 64,
-          "tob": 1781,
+          "ec": 36,
+          "tob": 1779,
           "overseas": 0,
-          "other": 3,
-          "total": 1848
+          "other": 0,
+          "total": 1815
         }
       }
     },
@@ -32003,11 +31632,11 @@
           "total": 4132
         },
         "2026-11": {
-          "ec": 28,
-          "tob": 1810,
+          "ec": 13,
+          "tob": 1781,
           "overseas": 0,
           "other": 0,
-          "total": 1838
+          "total": 1794
         }
       }
     },
@@ -32087,11 +31716,11 @@
           "total": 328
         },
         "2026-11": {
-          "ec": 67,
-          "tob": 1812,
+          "ec": 32,
+          "tob": 1772,
           "overseas": 0,
-          "other": 51,
-          "total": 1930
+          "other": 50,
+          "total": 1854
         }
       }
     },
@@ -32171,11 +31800,11 @@
           "total": 2711
         },
         "2026-11": {
-          "ec": 157,
-          "tob": 1778,
+          "ec": 45,
+          "tob": 1765,
           "overseas": 0,
-          "other": 12,
-          "total": 1947
+          "other": 0,
+          "total": 1810
         }
       }
     },
@@ -32255,11 +31884,11 @@
           "total": 133
         },
         "2026-11": {
-          "ec": 84,
-          "tob": 1840,
+          "ec": 38,
+          "tob": 1775,
           "overseas": 0,
-          "other": 3,
-          "total": 1927
+          "other": 0,
+          "total": 1813
         }
       }
     },
@@ -32339,11 +31968,11 @@
           "total": 3656
         },
         "2026-11": {
-          "ec": 186,
-          "tob": 1790,
+          "ec": 36,
+          "tob": 1775,
           "overseas": 0,
-          "other": 17,
-          "total": 1993
+          "other": 0,
+          "total": 1811
         }
       }
     },
@@ -32423,11 +32052,11 @@
           "total": 3982
         },
         "2026-11": {
-          "ec": 18,
+          "ec": 7,
           "tob": 1766,
           "overseas": 0,
-          "other": 3,
-          "total": 1787
+          "other": 0,
+          "total": 1773
         }
       }
     },
@@ -32507,11 +32136,11 @@
           "total": 2801
         },
         "2026-11": {
-          "ec": 52,
+          "ec": 17,
           "tob": 0,
           "overseas": 0,
-          "other": 6,
-          "total": 58
+          "other": 0,
+          "total": 17
         }
       }
     },
@@ -32591,11 +32220,11 @@
           "total": 3398
         },
         "2026-11": {
-          "ec": 20,
-          "tob": 2252,
+          "ec": 3,
+          "tob": 2245,
           "overseas": 0,
-          "other": 4,
-          "total": 2276
+          "other": 0,
+          "total": 2248
         }
       }
     },
@@ -32675,10 +32304,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 56,
+          "tob": 55,
           "overseas": 0,
           "other": 0,
-          "total": 56
+          "total": 55
         }
       }
     },
@@ -32764,11 +32393,11 @@
           "total": 10
         },
         "2026-11": {
-          "ec": 22,
-          "tob": 289,
+          "ec": 21,
+          "tob": 288,
           "overseas": 0,
-          "other": 1,
-          "total": 312
+          "other": 0,
+          "total": 309
         }
       }
     },
@@ -32854,11 +32483,11 @@
           "total": 133
         },
         "2026-11": {
-          "ec": 12,
-          "tob": 2489,
+          "ec": 10,
+          "tob": 2488,
           "overseas": 0,
           "other": 0,
-          "total": 2501
+          "total": 2498
         }
       }
     },
@@ -32945,11 +32574,11 @@
           "total": 18
         },
         "2026-11": {
-          "ec": 78,
-          "tob": 13,
+          "ec": 12,
+          "tob": 0,
           "overseas": 0,
-          "other": 9,
-          "total": 100
+          "other": 0,
+          "total": 12
         }
       }
     },
@@ -33001,11 +32630,11 @@
           "total": 102
         },
         "2026-11": {
-          "ec": 379,
-          "tob": 26,
+          "ec": 78,
+          "tob": 8,
           "overseas": 0,
-          "other": 36,
-          "total": 441
+          "other": 0,
+          "total": 86
         }
       }
     },
@@ -33057,11 +32686,11 @@
           "total": 10
         },
         "2026-11": {
-          "ec": 5,
+          "ec": 1,
           "tob": 12,
           "overseas": 0,
           "other": 50,
-          "total": 67
+          "total": 63
         }
       }
     },
@@ -33954,13 +33583,6 @@
           "overseas": 0,
           "other": 0,
           "total": 3
-        },
-        "2026-11": {
-          "ec": 1,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -34038,13 +33660,6 @@
           "overseas": 0,
           "other": 0,
           "total": 4
-        },
-        "2026-11": {
-          "ec": 1,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -34382,11 +33997,11 @@
           "total": 451
         },
         "2026-11": {
-          "ec": 11,
-          "tob": 506,
+          "ec": 5,
+          "tob": 247,
           "overseas": 0,
           "other": 0,
-          "total": 517
+          "total": 252
         }
       }
     },
@@ -34466,11 +34081,11 @@
           "total": 481
         },
         "2026-11": {
-          "ec": 9,
-          "tob": 643,
+          "ec": 3,
+          "tob": 307,
           "overseas": 0,
-          "other": 1,
-          "total": 653
+          "other": 0,
+          "total": 310
         }
       }
     },
@@ -34550,11 +34165,11 @@
           "total": 28
         },
         "2026-11": {
-          "ec": 3,
-          "tob": 17,
+          "ec": 2,
+          "tob": 9,
           "overseas": 0,
           "other": 0,
-          "total": 20
+          "total": 11
         }
       }
     },
@@ -34634,11 +34249,11 @@
           "total": 561
         },
         "2026-11": {
-          "ec": 9,
-          "tob": 525,
+          "ec": 3,
+          "tob": 267,
           "overseas": 0,
-          "other": 1,
-          "total": 535
+          "other": 0,
+          "total": 270
         }
       }
     },
@@ -34718,11 +34333,11 @@
           "total": 500
         },
         "2026-11": {
-          "ec": 27,
-          "tob": 475,
+          "ec": 13,
+          "tob": 260,
           "overseas": 0,
           "other": 0,
-          "total": 502
+          "total": 273
         }
       }
     },
@@ -35152,11 +34767,11 @@
           "total": 70
         },
         "2026-11": {
-          "ec": 65,
-          "tob": 5,
+          "ec": 32,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 70
+          "total": 34
         }
       }
     },
@@ -35236,11 +34851,11 @@
           "total": 35
         },
         "2026-11": {
-          "ec": 7,
-          "tob": 6,
+          "ec": 2,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 13
+          "total": 6
         }
       }
     },
@@ -35320,11 +34935,11 @@
           "total": 87
         },
         "2026-11": {
-          "ec": 96,
-          "tob": 4,
+          "ec": 8,
+          "tob": 2,
           "overseas": 0,
-          "other": 4,
-          "total": 104
+          "other": 0,
+          "total": 10
         }
       }
     },
@@ -35404,11 +35019,11 @@
           "total": 40
         },
         "2026-11": {
-          "ec": 56,
-          "tob": 9,
+          "ec": 15,
+          "tob": 0,
           "overseas": 0,
-          "other": 14,
-          "total": 79
+          "other": 0,
+          "total": 15
         }
       }
     },
@@ -35488,11 +35103,11 @@
           "total": 184
         },
         "2026-11": {
-          "ec": 116,
-          "tob": 56,
+          "ec": 11,
+          "tob": 16,
           "overseas": 0,
-          "other": 10,
-          "total": 182
+          "other": 0,
+          "total": 27
         }
       }
     },
@@ -36125,11 +35740,11 @@
           "total": 28
         },
         "2026-11": {
-          "ec": 4,
+          "ec": 3,
           "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 5
+          "other": 0,
+          "total": 3
         }
       }
     },
@@ -36272,11 +35887,11 @@
           "total": 5
         },
         "2026-11": {
-          "ec": 6,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 6
+          "total": 2
         }
       }
     },
@@ -36370,11 +35985,11 @@
           "total": 39
         },
         "2026-11": {
-          "ec": 64,
+          "ec": 31,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 64
+          "total": 31
         }
       }
     },
@@ -36438,13 +36053,6 @@
           "overseas": 0,
           "other": 0,
           "total": 3
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 0,
-          "overseas": 0,
-          "other": 1,
-          "total": 1
         }
       }
     },
@@ -36515,13 +36123,6 @@
           "overseas": 0,
           "other": 0,
           "total": 4
-        },
-        "2026-11": {
-          "ec": 32,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 32
         }
       }
     },
@@ -36592,13 +36193,6 @@
           "overseas": 0,
           "other": 0,
           "total": 52
-        },
-        "2026-11": {
-          "ec": 2,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -37091,11 +36685,11 @@
           "total": 14
         },
         "2026-11": {
-          "ec": 6,
-          "tob": 14,
+          "ec": 1,
+          "tob": 9,
           "overseas": 0,
           "other": 0,
-          "total": 20
+          "total": 10
         }
       }
     },
@@ -37175,11 +36769,11 @@
           "total": 14
         },
         "2026-11": {
-          "ec": 15,
-          "tob": 3,
+          "ec": 7,
+          "tob": 2,
           "overseas": 0,
-          "other": 1,
-          "total": 19
+          "other": 0,
+          "total": 9
         }
       }
     },
@@ -37259,11 +36853,11 @@
           "total": 14
         },
         "2026-11": {
-          "ec": 2,
+          "ec": 1,
           "tob": 3,
           "overseas": 0,
-          "other": 2,
-          "total": 7
+          "other": 0,
+          "total": 4
         }
       }
     },
@@ -38511,11 +38105,11 @@
           "total": 50
         },
         "2026-11": {
-          "ec": 42,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 42
+          "total": 2
         }
       }
     },
@@ -38595,11 +38189,11 @@
           "total": 37
         },
         "2026-11": {
-          "ec": 32,
+          "ec": 2,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 32
+          "total": 2
         }
       }
     },
@@ -38763,11 +38357,11 @@
           "total": 3
         },
         "2026-11": {
-          "ec": 4,
+          "ec": 1,
           "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 5
+          "other": 0,
+          "total": 1
         }
       }
     },
@@ -38871,13 +38465,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 164,
-          "overseas": 0,
-          "other": 0,
-          "total": 164
         }
       }
     },
@@ -38955,13 +38542,6 @@
           "overseas": 0,
           "other": 0,
           "total": 15
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 274,
-          "overseas": 0,
-          "other": 0,
-          "total": 274
         }
       }
     },
@@ -39039,13 +38619,6 @@
           "overseas": 0,
           "other": 0,
           "total": 43
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 192,
-          "overseas": 0,
-          "other": 0,
-          "total": 192
         }
       }
     },
@@ -40054,13 +39627,6 @@
           "overseas": 0,
           "other": 0,
           "total": 511
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 3,
-          "overseas": 0,
-          "other": 0,
-          "total": 3
         }
       }
     },
@@ -40659,10 +40225,10 @@
         },
         "2026-11": {
           "ec": 2,
-          "tob": 2,
+          "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 4
+          "total": 2
         }
       }
     },
@@ -40740,13 +40306,6 @@
           "overseas": 0,
           "other": 0,
           "total": 76
-        },
-        "2026-11": {
-          "ec": 6,
-          "tob": 0,
-          "overseas": 0,
-          "other": 1,
-          "total": 7
         }
       }
     },
@@ -40826,11 +40385,11 @@
           "total": 83
         },
         "2026-11": {
-          "ec": 6,
+          "ec": 1,
           "tob": 0,
           "overseas": 0,
-          "other": 2,
-          "total": 8
+          "other": 0,
+          "total": 1
         }
       }
     },
@@ -40847,11 +40406,11 @@
           "total": 1615
         },
         "2026-11": {
-          "ec": 71,
-          "tob": 1357,
+          "ec": 13,
+          "tob": 523,
           "overseas": 0,
-          "other": 1,
-          "total": 1429
+          "other": 0,
+          "total": 536
         }
       }
     },
@@ -40868,11 +40427,11 @@
           "total": 1618
         },
         "2026-11": {
-          "ec": 89,
-          "tob": 1489,
+          "ec": 36,
+          "tob": 551,
           "overseas": 0,
-          "other": 1,
-          "total": 1579
+          "other": 0,
+          "total": 587
         }
       }
     },
@@ -40889,11 +40448,11 @@
           "total": 1629
         },
         "2026-11": {
-          "ec": 69,
-          "tob": 1490,
+          "ec": 12,
+          "tob": 540,
           "overseas": 0,
-          "other": 1,
-          "total": 1560
+          "other": 0,
+          "total": 552
         }
       }
     },
@@ -41013,13 +40572,6 @@
           "overseas": 0,
           "other": 0,
           "total": 6
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -41169,11 +40721,11 @@
           "total": 116
         },
         "2026-11": {
-          "ec": 19,
+          "ec": 11,
           "tob": 134,
           "overseas": 0,
-          "other": 34,
-          "total": 187
+          "other": 0,
+          "total": 145
         }
       }
     },
@@ -41207,8 +40759,8 @@
           "ec": 32,
           "tob": 154,
           "overseas": 0,
-          "other": 25,
-          "total": 211
+          "other": 0,
+          "total": 186
         }
       }
     },
@@ -41239,11 +40791,11 @@
           "total": 177
         },
         "2026-11": {
-          "ec": 21,
+          "ec": 9,
           "tob": 134,
           "overseas": 0,
-          "other": 31,
-          "total": 186
+          "other": 0,
+          "total": 143
         }
       }
     },
@@ -42652,11 +42204,11 @@
           "total": 2034
         },
         "2026-11": {
-          "ec": 8809,
+          "ec": 1100,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 8809
+          "total": 1100
         }
       }
     },
@@ -42741,13 +42293,6 @@
           "overseas": 100,
           "other": 0,
           "total": 100
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 101,
-          "overseas": 0,
-          "other": 0,
-          "total": 101
         }
       }
     },
@@ -42878,13 +42423,6 @@
           "overseas": 0,
           "other": 0,
           "total": 100
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -42898,15 +42436,7 @@
       "sku_code": "MF24_charm",
       "sku_name": "MilleFee ぷくぷく涙袋パレット用チャーム（予備品）",
       "first_shipment_date": "2025-04-21",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 55,
-          "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 55
-        }
-      }
+      "monthly_shipments": {}
     },
     {
       "sku_code": "nvt-ribbon-PhoneGrip",
@@ -42926,13 +42456,6 @@
           "overseas": 170,
           "other": 0,
           "total": 170
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -42954,13 +42477,6 @@
           "overseas": 200,
           "other": 0,
           "total": 200
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -43232,13 +42748,6 @@
           "overseas": 1,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -43257,13 +42766,6 @@
         "2026-03": {
           "ec": 1,
           "tob": 0,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
           "overseas": 0,
           "other": 0,
           "total": 1
@@ -43352,11 +42854,11 @@
           "total": 315
         },
         "2026-11": {
-          "ec": 679,
+          "ec": 93,
           "tob": 200,
           "overseas": 0,
           "other": 0,
-          "total": 879
+          "total": 293
         }
       }
     },
@@ -43442,11 +42944,11 @@
           "total": 443
         },
         "2026-11": {
-          "ec": 376,
+          "ec": 203,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 376
+          "total": 203
         }
       }
     },
@@ -43685,11 +43187,11 @@
           "total": 116
         },
         "2026-11": {
-          "ec": 981,
+          "ec": 100,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 981
+          "total": 100
         }
       }
     },
@@ -43724,16 +43226,8 @@
     {
       "sku_code": "mf-nvt-ribbonkeyring",
       "sku_name": "リボンキーホルダー",
-      "first_shipment_date": "2026-11-27",
-      "monthly_shipments": {
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
-        }
-      }
+      "first_shipment_date": null,
+      "monthly_shipments": {}
     },
     {
       "sku_code": "mf-mo-giftbox01",
@@ -44006,11 +43500,11 @@
           "total": 57
         },
         "2026-11": {
-          "ec": 22,
+          "ec": 11,
           "tob": 0,
           "overseas": 0,
-          "other": 1,
-          "total": 23
+          "other": 0,
+          "total": 11
         }
       }
     },
@@ -44049,10 +43543,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 570,
+          "tob": 300,
           "overseas": 0,
-          "other": 120,
-          "total": 690
+          "other": 30,
+          "total": 330
         }
       }
     },
@@ -44098,10 +43592,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 30275,
+          "tob": 15700,
           "overseas": 0,
-          "other": 6071,
-          "total": 36346
+          "other": 1800,
+          "total": 17500
         }
       }
     },
@@ -44179,13 +43673,6 @@
           "overseas": 0,
           "other": 0,
           "total": 200
-        },
-        "2026-11": {
-          "ec": 121,
-          "tob": 0,
-          "overseas": 0,
-          "other": 18,
-          "total": 139
         }
       }
     },
@@ -44314,10 +43801,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 14,
+          "tob": 13,
           "overseas": 0,
           "other": 0,
-          "total": 14
+          "total": 13
         }
       }
     },
@@ -44388,11 +43875,11 @@
           "total": 178
         },
         "2026-11": {
-          "ec": 170,
+          "ec": 25,
           "tob": 0,
           "overseas": 0,
           "other": 0,
-          "total": 170
+          "total": 25
         }
       }
     },
@@ -44424,10 +43911,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 4330,
+          "tob": 2900,
           "overseas": 0,
-          "other": 130,
-          "total": 4460
+          "other": 0,
+          "total": 2900
         }
       }
     },
@@ -44459,10 +43946,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 1200,
+          "tob": 1000,
           "overseas": 0,
           "other": 0,
-          "total": 1200
+          "total": 1000
         }
       }
     },
@@ -44507,11 +43994,11 @@
           "total": 6168
         },
         "2026-11": {
-          "ec": 1612,
-          "tob": 4801,
+          "ec": 874,
+          "tob": 3901,
           "overseas": 0,
           "other": 0,
-          "total": 6413
+          "total": 4775
         }
       }
     },
@@ -44542,11 +44029,11 @@
           "total": 16782
         },
         "2026-11": {
-          "ec": 2748,
-          "tob": 12215,
+          "ec": 1389,
+          "tob": 8971,
           "overseas": 0,
-          "other": 2467,
-          "total": 17430
+          "other": 540,
+          "total": 10900
         }
       }
     },
@@ -44577,11 +44064,11 @@
           "total": 19294
         },
         "2026-11": {
-          "ec": 3879,
-          "tob": 9450,
+          "ec": 2003,
+          "tob": 7839,
           "overseas": 0,
-          "other": 622,
-          "total": 13951
+          "other": 595,
+          "total": 10437
         }
       }
     },
@@ -45148,10 +44635,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 12,
+          "tob": 8,
           "overseas": 0,
           "other": 0,
-          "total": 12
+          "total": 8
         }
       }
     },
@@ -45195,13 +44682,6 @@
           "total": 1
         },
         "2026-03": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
-        },
-        "2026-11": {
           "ec": 0,
           "tob": 1,
           "overseas": 0,
@@ -45286,10 +44766,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -45516,10 +44996,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 8,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 2
         }
       }
     },
@@ -45710,10 +45190,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 3,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 3
+          "total": 1
         }
       }
     },
@@ -45853,13 +45333,6 @@
           "overseas": 0,
           "other": 0,
           "total": 2
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 102,
-          "overseas": 0,
-          "other": 0,
-          "total": 102
         }
       }
     },
@@ -45952,10 +45425,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 30,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 30
+          "total": 4
         }
       }
     },
@@ -46022,10 +45495,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 14,
+          "tob": 7,
           "overseas": 0,
           "other": 0,
-          "total": 14
+          "total": 7
         }
       }
     },
@@ -46099,10 +45572,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 2,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         }
       }
     },
@@ -46183,10 +45656,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 26,
+          "tob": 22,
           "overseas": 0,
-          "other": 1,
-          "total": 27
+          "other": 0,
+          "total": 22
         }
       }
     },
@@ -46267,10 +45740,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 15,
+          "tob": 8,
           "overseas": 0,
           "other": 0,
-          "total": 15
+          "total": 8
         }
       }
     },
@@ -46344,10 +45817,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 29,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 5
         }
       }
     },
@@ -46505,10 +45978,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 8,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 2
         }
       }
     },
@@ -46694,10 +46167,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 23,
+          "tob": 7,
           "overseas": 0,
           "other": 0,
-          "total": 23
+          "total": 7
         }
       }
     },
@@ -46831,13 +46304,6 @@
           "overseas": 0,
           "other": 0,
           "total": 62
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 0,
-          "overseas": 0,
-          "other": 1,
-          "total": 1
         }
       }
     },
@@ -46908,13 +46374,6 @@
           "overseas": 0,
           "other": 0,
           "total": 12
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -47065,10 +46524,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 69,
+          "tob": 65,
           "overseas": 0,
           "other": 0,
-          "total": 69
+          "total": 65
         }
       }
     },
@@ -47247,10 +46706,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 132,
+          "tob": 114,
           "overseas": 0,
-          "other": 1,
-          "total": 133
+          "other": 0,
+          "total": 114
         }
       }
     },
@@ -47300,13 +46759,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 1,
-          "total": 3
         }
       }
     },
@@ -47345,10 +46797,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 180,
+          "tob": 40,
           "overseas": 0,
           "other": 0,
-          "total": 180
+          "total": 40
         }
       }
     },
@@ -47441,10 +46893,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 2,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         }
       }
     },
@@ -48147,10 +47599,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 58,
+          "tob": 30,
           "overseas": 0,
           "other": 0,
-          "total": 58
+          "total": 30
         }
       }
     },
@@ -48245,10 +47697,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 6,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 6
         }
       }
     },
@@ -48839,13 +48291,6 @@
           "total": 22
         },
         "2026-06": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
-        },
-        "2026-11": {
           "ec": 0,
           "tob": 1,
           "overseas": 0,
@@ -49651,10 +49096,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 24,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 24
+          "total": 10
         }
       }
     },
@@ -49721,10 +49166,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 24,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 24
+          "total": 10
         }
       }
     },
@@ -49839,10 +49284,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 6,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 6
         }
       }
     },
@@ -49888,10 +49333,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 18,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 18
+          "total": 3
         }
       }
     },
@@ -49944,10 +49389,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 111,
+          "tob": 65,
           "overseas": 0,
           "other": 0,
-          "total": 111
+          "total": 65
         }
       }
     },
@@ -49979,10 +49424,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 165,
+          "tob": 156,
           "overseas": 0,
-          "other": 1,
-          "total": 166
+          "other": 0,
+          "total": 156
         }
       }
     },
@@ -50014,10 +49459,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 173,
+          "tob": 140,
           "overseas": 0,
-          "other": 1,
-          "total": 174
+          "other": 0,
+          "total": 140
         }
       }
     },
@@ -50049,10 +49494,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 31,
+          "tob": 22,
           "overseas": 0,
           "other": 0,
-          "total": 31
+          "total": 22
         }
       }
     },
@@ -50084,10 +49529,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 47,
+          "tob": 6,
           "overseas": 0,
           "other": 0,
-          "total": 47
+          "total": 6
         }
       }
     },
@@ -50121,8 +49566,8 @@
           "ec": 0,
           "tob": 4,
           "overseas": 0,
-          "other": 1,
-          "total": 5
+          "other": 0,
+          "total": 4
         }
       }
     },
@@ -50140,10 +49585,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 333,
+          "tob": 152,
           "overseas": 0,
           "other": 0,
-          "total": 333
+          "total": 152
         }
       }
     },
@@ -50434,10 +49879,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 29,
+          "tob": 24,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 24
         }
       }
     },
@@ -51027,10 +50472,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 29,
+          "tob": 24,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 24
         }
       }
     },
@@ -51101,13 +50546,6 @@
           "overseas": 0,
           "other": 0,
           "total": 2
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 53,
-          "overseas": 0,
-          "other": 0,
-          "total": 53
         }
       }
     },
@@ -51164,13 +50602,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -51430,13 +50861,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 51,
-          "overseas": 0,
-          "other": 0,
-          "total": 51
         }
       }
     },
@@ -51517,10 +50941,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 18,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 18
+          "total": 5
         }
       }
     },
@@ -51765,13 +51189,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -51852,10 +51269,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 8,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 8
         }
       }
     },
@@ -51936,10 +51353,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 8,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 8
         }
       }
     },
@@ -52020,10 +51437,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 8,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 8
         }
       }
     },
@@ -52104,10 +51521,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 9,
+          "tob": 6,
           "overseas": 0,
           "other": 0,
-          "total": 9
+          "total": 6
         }
       }
     },
@@ -52188,10 +51605,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 8,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 4
         }
       }
     },
@@ -52272,10 +51689,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 2,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         }
       }
     },
@@ -52349,10 +51766,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 2,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 2
+          "total": 1
         }
       }
     },
@@ -52404,10 +51821,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 29,
+          "tob": 24,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 24
         }
       }
     },
@@ -53796,10 +53213,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 52,
+          "tob": 13,
           "overseas": 0,
           "other": 0,
-          "total": 52
+          "total": 13
         }
       }
     },
@@ -53880,10 +53297,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 52,
+          "tob": 14,
           "overseas": 0,
           "other": 0,
-          "total": 52
+          "total": 14
         }
       }
     },
@@ -53964,10 +53381,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 53,
+          "tob": 13,
           "overseas": 0,
           "other": 0,
-          "total": 53
+          "total": 13
         }
       }
     },
@@ -54691,10 +54108,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 10,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 10
+          "total": 2
         }
       }
     },
@@ -54775,10 +54192,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 10,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 10
+          "total": 2
         }
       }
     },
@@ -54859,10 +54276,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 8,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 2
         }
       }
     },
@@ -54943,10 +54360,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 8,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 8
+          "total": 2
         }
       }
     },
@@ -54968,13 +54385,6 @@
           "overseas": 0,
           "other": 0,
           "total": 3
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -55020,10 +54430,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 29,
+          "tob": 24,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 24
         }
       }
     },
@@ -55104,10 +54514,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 4
         }
       }
     },
@@ -55188,10 +54598,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 4
         }
       }
     },
@@ -55272,10 +54682,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 4
         }
       }
     },
@@ -55356,10 +54766,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 4
         }
       }
     },
@@ -55734,10 +55144,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 3,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 3
+          "total": 1
         }
       }
     },
@@ -55818,10 +55228,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 3,
+          "tob": 1,
           "overseas": 0,
           "other": 0,
-          "total": 3
+          "total": 1
         }
       }
     },
@@ -55916,10 +55326,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 19,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 19
+          "total": 10
         }
       }
     },
@@ -56000,10 +55410,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 125,
+          "tob": 68,
           "overseas": 0,
           "other": 0,
-          "total": 125
+          "total": 68
         }
       }
     },
@@ -56084,10 +55494,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 138,
+          "tob": 80,
           "overseas": 0,
           "other": 0,
-          "total": 138
+          "total": 80
         }
       }
     },
@@ -56168,10 +55578,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 139,
+          "tob": 81,
           "overseas": 0,
           "other": 0,
-          "total": 139
+          "total": 81
         }
       }
     },
@@ -56252,10 +55662,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -56336,10 +55746,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -56420,10 +55830,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -56504,10 +55914,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -56609,10 +56019,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -56714,10 +56124,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -56819,10 +56229,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 29,
+          "tob": 24,
           "overseas": 0,
           "other": 0,
-          "total": 29
+          "total": 24
         }
       }
     },
@@ -56903,10 +56313,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 22,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 22
+          "total": 5
         }
       }
     },
@@ -56987,10 +56397,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 22,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 22
+          "total": 5
         }
       }
     },
@@ -57071,10 +56481,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 19,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 19
+          "total": 5
         }
       }
     },
@@ -57155,10 +56565,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 19,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 19
+          "total": 5
         }
       }
     },
@@ -57239,10 +56649,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 23,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 23
+          "total": 5
         }
       }
     },
@@ -57764,10 +57174,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 23,
+          "tob": 7,
           "overseas": 0,
           "other": 0,
-          "total": 23
+          "total": 7
         }
       }
     },
@@ -57848,10 +57258,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 173,
+          "tob": 7,
           "overseas": 0,
           "other": 0,
-          "total": 173
+          "total": 7
         }
       }
     },
@@ -57932,10 +57342,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 93,
+          "tob": 7,
           "overseas": 0,
           "other": 0,
-          "total": 93
+          "total": 7
         }
       }
     },
@@ -58016,10 +57426,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 270,
+          "tob": 32,
           "overseas": 0,
           "other": 0,
-          "total": 270
+          "total": 32
         }
       }
     },
@@ -58776,13 +58186,6 @@
           "overseas": 0,
           "other": 0,
           "total": 12
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -58853,13 +58256,6 @@
           "overseas": 0,
           "other": 0,
           "total": 12
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -58933,10 +58329,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 86,
+          "tob": 78,
           "overseas": 0,
           "other": 0,
-          "total": 86
+          "total": 78
         }
       }
     },
@@ -59010,10 +58406,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 84,
+          "tob": 76,
           "overseas": 0,
           "other": 0,
-          "total": 84
+          "total": 76
         }
       }
     },
@@ -59087,10 +58483,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 70,
+          "tob": 66,
           "overseas": 0,
           "other": 0,
-          "total": 70
+          "total": 66
         }
       }
     },
@@ -59164,10 +58560,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 71,
+          "tob": 66,
           "overseas": 0,
           "other": 0,
-          "total": 71
+          "total": 66
         }
       }
     },
@@ -59241,10 +58637,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 70,
+          "tob": 66,
           "overseas": 0,
           "other": 0,
-          "total": 70
+          "total": 66
         }
       }
     },
@@ -59318,10 +58714,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 71,
+          "tob": 66,
           "overseas": 0,
           "other": 0,
-          "total": 71
+          "total": 66
         }
       }
     },
@@ -59395,10 +58791,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 70,
+          "tob": 66,
           "overseas": 0,
           "other": 0,
-          "total": 70
+          "total": 66
         }
       }
     },
@@ -59472,10 +58868,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 72,
+          "tob": 66,
           "overseas": 0,
           "other": 0,
-          "total": 72
+          "total": 66
         }
       }
     },
@@ -59682,10 +59078,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 3,
+          "tob": 2,
           "overseas": 0,
           "other": 0,
-          "total": 3
+          "total": 2
         }
       }
     },
@@ -59738,10 +59134,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 123,
+          "tob": 112,
           "overseas": 0,
           "other": 0,
-          "total": 123
+          "total": 112
         }
       }
     },
@@ -59794,10 +59190,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 123,
+          "tob": 112,
           "overseas": 0,
           "other": 0,
-          "total": 123
+          "total": 112
         }
       }
     },
@@ -59850,10 +59246,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 123,
+          "tob": 112,
           "overseas": 0,
           "other": 0,
-          "total": 123
+          "total": 112
         }
       }
     },
@@ -59906,10 +59302,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 126,
+          "tob": 113,
           "overseas": 0,
           "other": 0,
-          "total": 126
+          "total": 113
         }
       }
     },
@@ -59962,10 +59358,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 124,
+          "tob": 113,
           "overseas": 0,
           "other": 0,
-          "total": 124
+          "total": 113
         }
       }
     },
@@ -60018,10 +59414,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 124,
+          "tob": 113,
           "overseas": 0,
           "other": 0,
-          "total": 124
+          "total": 113
         }
       }
     },
@@ -60074,10 +59470,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 123,
+          "tob": 112,
           "overseas": 0,
           "other": 0,
-          "total": 123
+          "total": 112
         }
       }
     },
@@ -60130,10 +59526,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 123,
+          "tob": 112,
           "overseas": 0,
           "other": 0,
-          "total": 123
+          "total": 112
         }
       }
     },
@@ -60200,10 +59596,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 7,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 7
+          "total": 4
         }
       }
     },
@@ -60228,10 +59624,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 7,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 7
+          "total": 4
         }
       }
     },
@@ -60256,10 +59652,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 7,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 7
+          "total": 4
         }
       }
     },
@@ -60284,10 +59680,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 7,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 7
+          "total": 4
         }
       }
     },
@@ -60319,10 +59715,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 61,
+          "tob": 38,
           "overseas": 0,
           "other": 0,
-          "total": 61
+          "total": 38
         }
       }
     },
@@ -60354,10 +59750,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 68,
+          "tob": 43,
           "overseas": 0,
           "other": 0,
-          "total": 68
+          "total": 43
         }
       }
     },
@@ -60389,10 +59785,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 83,
+          "tob": 30,
           "overseas": 0,
           "other": 0,
-          "total": 83
+          "total": 30
         }
       }
     },
@@ -60424,10 +59820,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 85,
+          "tob": 31,
           "overseas": 0,
           "other": 0,
-          "total": 85
+          "total": 31
         }
       }
     },
@@ -60466,10 +59862,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 97,
+          "tob": 24,
           "overseas": 0,
           "other": 0,
-          "total": 97
+          "total": 24
         }
       }
     },
@@ -60508,10 +59904,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 99,
+          "tob": 23,
           "overseas": 0,
           "other": 0,
-          "total": 99
+          "total": 23
         }
       }
     },
@@ -60550,10 +59946,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 96,
+          "tob": 23,
           "overseas": 0,
           "other": 0,
-          "total": 96
+          "total": 23
         }
       }
     },
@@ -60701,13 +60097,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 2,
-          "overseas": 0,
-          "other": 0,
-          "total": 2
         }
       }
     },
@@ -60739,10 +60128,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 175,
+          "tob": 163,
           "overseas": 0,
           "other": 0,
-          "total": 175
+          "total": 163
         }
       }
     },
@@ -60774,10 +60163,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 174,
+          "tob": 163,
           "overseas": 0,
           "other": 0,
-          "total": 174
+          "total": 163
         }
       }
     },
@@ -60809,10 +60198,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 174,
+          "tob": 163,
           "overseas": 0,
           "other": 0,
-          "total": 174
+          "total": 163
         }
       }
     },
@@ -60844,10 +60233,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 176,
+          "tob": 163,
           "overseas": 0,
           "other": 0,
-          "total": 176
+          "total": 163
         }
       }
     },
@@ -60879,10 +60268,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 171,
+          "tob": 160,
           "overseas": 0,
           "other": 0,
-          "total": 171
+          "total": 160
         }
       }
     },
@@ -60914,10 +60303,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 170,
+          "tob": 161,
           "overseas": 0,
           "other": 0,
-          "total": 170
+          "total": 161
         }
       }
     },
@@ -60949,10 +60338,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 169,
+          "tob": 160,
           "overseas": 0,
           "other": 0,
-          "total": 169
+          "total": 160
         }
       }
     },
@@ -60984,10 +60373,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 169,
+          "tob": 159,
           "overseas": 0,
           "other": 0,
-          "total": 169
+          "total": 159
         }
       }
     },
@@ -61019,10 +60408,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 168,
+          "tob": 159,
           "overseas": 0,
           "other": 0,
-          "total": 168
+          "total": 159
         }
       }
     },
@@ -61040,10 +60429,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 53,
+          "tob": 33,
           "overseas": 0,
           "other": 0,
-          "total": 53
+          "total": 33
         }
       }
     },
@@ -61061,10 +60450,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 52,
+          "tob": 33,
           "overseas": 0,
           "other": 0,
-          "total": 52
+          "total": 33
         }
       }
     },
@@ -61082,10 +60471,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 52,
+          "tob": 33,
           "overseas": 0,
           "other": 0,
-          "total": 52
+          "total": 33
         }
       }
     },
@@ -61103,10 +60492,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 53,
+          "tob": 33,
           "overseas": 0,
           "other": 0,
-          "total": 53
+          "total": 33
         }
       }
     },
@@ -61124,10 +60513,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 52,
+          "tob": 33,
           "overseas": 0,
           "other": 0,
-          "total": 52
+          "total": 33
         }
       }
     },
@@ -61159,10 +60548,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 125,
+          "tob": 109,
           "overseas": 0,
           "other": 0,
-          "total": 125
+          "total": 109
         }
       }
     },
@@ -61187,10 +60576,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 119,
+          "tob": 70,
           "overseas": 0,
           "other": 0,
-          "total": 119
+          "total": 70
         }
       }
     },
@@ -61215,10 +60604,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 118,
+          "tob": 68,
           "overseas": 0,
           "other": 0,
-          "total": 118
+          "total": 68
         }
       }
     },
@@ -61243,10 +60632,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 117,
+          "tob": 68,
           "overseas": 0,
           "other": 0,
-          "total": 117
+          "total": 68
         }
       }
     },
@@ -61369,10 +60758,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 5,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 5
+          "total": 3
         }
       }
     },
@@ -61453,10 +60842,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 66,
+          "tob": 38,
           "overseas": 0,
           "other": 0,
-          "total": 66
+          "total": 38
         }
       }
     },
@@ -61537,10 +60926,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 6,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 6
+          "total": 3
         }
       }
     },
@@ -61621,10 +61010,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 72,
+          "tob": 41,
           "overseas": 0,
           "other": 0,
-          "total": 72
+          "total": 41
         }
       }
     },
@@ -61695,13 +61084,6 @@
           "overseas": 0,
           "other": 0,
           "total": 4
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -61782,10 +61164,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 57,
+          "tob": 40,
           "overseas": 0,
           "other": 0,
-          "total": 57
+          "total": 40
         }
       }
     },
@@ -61866,10 +61248,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 83,
+          "tob": 28,
           "overseas": 0,
           "other": 0,
-          "total": 83
+          "total": 28
         }
       }
     },
@@ -62034,10 +61416,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 84,
+          "tob": 28,
           "overseas": 0,
           "other": 0,
-          "total": 84
+          "total": 28
         }
       }
     },
@@ -62118,10 +61500,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 85,
+          "tob": 31,
           "overseas": 0,
           "other": 0,
-          "total": 85
+          "total": 31
         }
       }
     },
@@ -62167,10 +61549,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 28,
+          "tob": 11,
           "overseas": 0,
           "other": 0,
-          "total": 28
+          "total": 11
         }
       }
     },
@@ -62216,10 +61598,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 25,
+          "tob": 9,
           "overseas": 0,
           "other": 0,
-          "total": 25
+          "total": 9
         }
       }
     },
@@ -62265,10 +61647,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 26,
+          "tob": 10,
           "overseas": 0,
           "other": 0,
-          "total": 26
+          "total": 10
         }
       }
     },
@@ -62314,10 +61696,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 3,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 3
         }
       }
     },
@@ -62363,10 +61745,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 4
         }
       }
     },
@@ -62412,10 +61794,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 11,
+          "tob": 4,
           "overseas": 0,
           "other": 0,
-          "total": 11
+          "total": 4
         }
       }
     },
@@ -64503,13 +63885,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -64566,13 +63941,6 @@
           "overseas": 0,
           "other": 0,
           "total": 1
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -64624,13 +63992,6 @@
           "total": 1
         },
         "2026-07": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
-        },
-        "2026-11": {
           "ec": 0,
           "tob": 1,
           "overseas": 0,
@@ -64919,10 +64280,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 333,
+          "tob": 152,
           "overseas": 0,
           "other": 0,
-          "total": 333
+          "total": 152
         }
       }
     },
@@ -64940,10 +64301,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 333,
+          "tob": 152,
           "overseas": 0,
-          "other": 1,
-          "total": 334
+          "other": 0,
+          "total": 152
         }
       }
     },
@@ -64961,10 +64322,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 333,
+          "tob": 152,
           "overseas": 0,
-          "other": 1,
-          "total": 334
+          "other": 0,
+          "total": 152
         }
       }
     },
@@ -66706,13 +66067,6 @@
           "overseas": 0,
           "other": 0,
           "total": 2
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -66783,13 +66137,6 @@
           "overseas": 0,
           "other": 0,
           "total": 2
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -67241,13 +66588,6 @@
           "overseas": 0,
           "other": 0,
           "total": 3
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -67311,13 +66651,6 @@
           "overseas": 0,
           "other": 0,
           "total": 3
-        },
-        "2026-11": {
-          "ec": 0,
-          "tob": 1,
-          "overseas": 0,
-          "other": 0,
-          "total": 1
         }
       }
     },
@@ -68636,10 +67969,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 41,
+          "tob": 20,
           "overseas": 0,
           "other": 0,
-          "total": 41
+          "total": 20
         }
       }
     },
@@ -68720,10 +68053,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 6,
+          "tob": 5,
           "overseas": 0,
           "other": 0,
-          "total": 6
+          "total": 5
         }
       }
     },
@@ -68804,10 +68137,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 49,
+          "tob": 27,
           "overseas": 0,
           "other": 0,
-          "total": 49
+          "total": 27
         }
       }
     },
@@ -68888,10 +68221,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 49,
+          "tob": 26,
           "overseas": 0,
           "other": 0,
-          "total": 49
+          "total": 26
         }
       }
     },
@@ -68990,10 +68323,10 @@
         },
         "2026-11": {
           "ec": 0,
-          "tob": 36,
+          "tob": 20,
           "overseas": 0,
           "other": 0,
-          "total": 36
+          "total": 20
         }
       }
     },

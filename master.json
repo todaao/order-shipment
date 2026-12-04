@@ -5825,16 +5825,6 @@
       "display_name": "PUNIKKO ボックス 6個入サイズ"
     },
     {
-      "jan": "4580805244435",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "PUNIKKO福袋2027 (5,000円)",
-      "sku_name": "",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "PUNIKKO福袋2027 (5,000円)"
-    },
-    {
       "jan": "4580805243346",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -6167,16 +6157,6 @@
       "status": "",
       "display_name": "なんでもいきもの ぷにっこ 天むすおにぎり",
       "discontinue_planned": true
-    },
-    {
-      "jan": "4580805244114",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ふっくらてざわりシール Sylvanian Families",
-      "sku_name": "",
-      "ip": "Sylvanian Families",
-      "status": "",
-      "display_name": "ふっくらてざわりシール Sylvanian Families"
     },
     {
       "jan": "4580805240543",
@@ -6579,26 +6559,6 @@
       "display_name": "ぷにっこ とろけるチョコスコーン"
     },
     {
-      "jan": "4580805242097",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ",
-      "sku_name": "とろけるドーナツシリーズ",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "ぷにっこ とろけるドーナツシリーズ"
-    },
-    {
-      "jan": "4580805242103",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ",
-      "sku_name": "とろけるドーナツシリーズ 6箱セット",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "ぷにっこ とろけるドーナツシリーズ 6箱セット"
-    },
-    {
       "jan": "4580805241564",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -6989,16 +6949,6 @@
       "display_name": "ぷにっこ もちもちトマトシリーズ"
     },
     {
-      "jan": "4580805242080",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ",
-      "sku_name": "もちもちトマトシリーズ",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "ぷにっこ もちもちトマトシリーズ"
-    },
-    {
       "jan": "4580805243803",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -7199,27 +7149,7 @@
       "display_name": "ぷにっこ ジュエルキャンディコレクション"
     },
     {
-      "jan": "4580805244367",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ",
-      "sku_name": "ジュエルキャンディコレクション",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "ぷにっこ ジュエルキャンディコレクション"
-    },
-    {
       "jan": "4580805242646",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ",
-      "sku_name": "ジュエルキャンディコレクション 6箱セット",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "ぷにっこ ジュエルキャンディコレクション 6箱セット"
-    },
-    {
-      "jan": "4580805244374",
       "category": "hobby",
       "brand": "TOKOTOYZ",
       "product_name": "ぷにっこ",
@@ -8169,6 +8099,86 @@
       "display_name": "ぷにっこ #消しかす。 ゆる～いなかまたち 6箱セット"
     },
     {
+      "jan": "4580805242059",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Comet Orange",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Comet Orange"
+    },
+    {
+      "jan": "4580805242073",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Cosmo Green",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Cosmo Green"
+    },
+    {
+      "jan": "4580805242097",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Galaxy Purple",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Galaxy Purple"
+    },
+    {
+      "jan": "4580805242042",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Mars Red",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Mars Red"
+    },
+    {
+      "jan": "4580805242080",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Meteor Blue",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Meteor Blue"
+    },
+    {
+      "jan": "4580805242110",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Milky Way",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Milky Way"
+    },
+    {
+      "jan": "4580805242066",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Starlight Yellow",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Starlight Yellow"
+    },
+    {
+      "jan": "4580805242103",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "ぷにっこ Wishcore",
+      "sku_name": "Venus Pink",
+      "ip": "自社オリジナル",
+      "status": "",
+      "display_name": "ぷにっこ Wishcore Venus Pink"
+    },
+    {
       "jan": "4580805241915",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -8277,26 +8287,6 @@
       "ip": "自社オリジナル",
       "status": "",
       "display_name": "ぷにっこ アニマル キュートなおしりシリーズ 6箱セット"
-    },
-    {
-      "jan": "4580805242066",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ カンロ ピュレグミシリーズ",
-      "sku_name": "",
-      "ip": "KANRO",
-      "status": "",
-      "display_name": "ぷにっこ カンロ ピュレグミシリーズ"
-    },
-    {
-      "jan": "4580805242073",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ カンロ ピュレグミシリーズ",
-      "sku_name": "6箱セット",
-      "ip": "KANRO",
-      "status": "",
-      "display_name": "ぷにっこ カンロ ピュレグミシリーズ 6箱セット"
     },
     {
       "jan": "JAN：4580805243186\n倉庫：pn-guidebook01",
@@ -8569,26 +8559,6 @@
       "display_name": "ぷにっこ スイーツ 夢色ふわもこケーキシリーズ 6箱セット"
     },
     {
-      "jan": "4580805244343",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ スイーツ",
-      "sku_name": "贅沢アイスクリームシリーズ",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "ぷにっこ スイーツ 贅沢アイスクリームシリーズ"
-    },
-    {
-      "jan": "4580805244350",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ スイーツ",
-      "sku_name": "贅沢アイスクリームシリーズ 6箱セット",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "ぷにっこ スイーツ 贅沢アイスクリームシリーズ 6箱セット"
-    },
-    {
       "jan": "4580805242905",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -8757,26 +8727,6 @@
       "ip": "モンチッチ/蒙奇奇",
       "status": "",
       "display_name": "ぷにっこ モンチッチ モンチッチちゃん"
-    },
-    {
-      "jan": "4580805244381",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ リラックマ",
-      "sku_name": "GummiDropシリーズ",
-      "ip": "リラックマ/轻松熊",
-      "status": "",
-      "display_name": "ぷにっこ リラックマ GummiDropシリーズ"
-    },
-    {
-      "jan": "4580805242042",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "ぷにっこ リラックマ",
-      "sku_name": "GummiDropシリーズ 6箱セット",
-      "ip": "リラックマ/轻松熊",
-      "status": "",
-      "display_name": "ぷにっこ リラックマ GummiDropシリーズ 6箱セット"
     },
     {
       "jan": "4580805241090",
@@ -9179,6 +9129,16 @@
       "display_name": "ナルミヤキャラクターズ ちびコレフィギュア おすわりシリーズ 6箱セット"
     },
     {
+      "jan": "4580805244114",
+      "category": "hobby",
+      "brand": "TOKOTOYZ",
+      "product_name": "フロッキーシール Sylvanian Families",
+      "sku_name": "",
+      "ip": "Sylvanian Families",
+      "status": "",
+      "display_name": "フロッキーシール Sylvanian Families"
+    },
+    {
       "jan": "4580805243018",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -9289,26 +9249,6 @@
       "display_name": "メゾピアノ 絵変わりトイカメラ ベリエちゃん"
     },
     {
-      "jan": "4580805244398",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "モンチッチ デジタルミニカメラ",
-      "sku_name": "",
-      "ip": "モンチッチ/蒙奇奇",
-      "status": "",
-      "display_name": "モンチッチ デジタルミニカメラ"
-    },
-    {
-      "jan": "4580805244404",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "モンチッチ デジタルミニカメラ",
-      "sku_name": "4箱セット",
-      "ip": "モンチッチ/蒙奇奇",
-      "status": "",
-      "display_name": "モンチッチ デジタルミニカメラ 4箱セット"
-    },
-    {
       "jan": "4580805243391",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -9337,36 +9277,6 @@
       "ip": "リラックマ/轻松熊",
       "status": "",
       "display_name": "リラックマ シルエットカラビナ リラックマ"
-    },
-    {
-      "jan": "4580805244411",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "旅するPUNIKKOシリーズ",
-      "sku_name": "京都限定 京菓子 ~春夏コレクション~",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "旅するPUNIKKOシリーズ 京都限定 京菓子 ~春夏コレクション~"
-    },
-    {
-      "jan": "4580805244428",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "旅するPUNIKKOシリーズ",
-      "sku_name": "京都限定 京菓子 ~秋冬コレクション~",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "旅するPUNIKKOシリーズ 京都限定 京菓子 ~秋冬コレクション~"
-    },
-    {
-      "jan": "4580805241182",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "旅するPUNIKKOシリーズ",
-      "sku_name": "京都限定 湯豆腐 嵯峨野",
-      "ip": "嵯峨野",
-      "status": "",
-      "display_name": "旅するPUNIKKOシリーズ 京都限定 湯豆腐 嵯峨野"
     },
     {
       "jan": "4580805242226",
@@ -9399,16 +9309,6 @@
       "display_name": "旅するPUNIKKOシリーズ 原宿限定 レインボーわたあめ"
     },
     {
-      "jan": "4580805242059",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "旅するPUNIKKOシリーズ",
-      "sku_name": "大阪限定 たこ焼き",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "旅するPUNIKKOシリーズ 大阪限定 たこ焼き"
-    },
-    {
       "jan": "4580805244312",
       "category": "hobby",
       "brand": "TOKOTOYZ",
@@ -9430,16 +9330,6 @@
     },
     {
       "jan": "4580805243421",
-      "category": "hobby",
-      "brand": "TOKOTOYZ",
-      "product_name": "旅するPUNIKKOシリーズ",
-      "sku_name": "広島限定 もみじ饅頭",
-      "ip": "自社オリジナル",
-      "status": "",
-      "display_name": "旅するPUNIKKOシリーズ 広島限定 もみじ饅頭"
-    },
-    {
-      "jan": "4580805242110",
       "category": "hobby",
       "brand": "TOKOTOYZ",
       "product_name": "旅するPUNIKKOシリーズ",
